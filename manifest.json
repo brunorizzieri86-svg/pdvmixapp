@@ -1,12 +1,12 @@
 {
   "name": "PDVMix - Vendas e Gestão",
   "short_name": "PDVMix",
-  "description": "Gestão para pequenos negócios com módulos independentes: açaí/sorveteria, marmitas congeladas, temporada, FreteMix (cálculo de fretes) e investimentos.",
-  "start_url": "./index.html?v=1.27.0",
+  "description": "Gestão para alimentação com módulos independentes para açaí, sorveteria, lanchonete e marmitas congeladas. Funciona offline.",
+  "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "any",
-  "background_color": "#FBFAFC",
+  "background_color": "#F7F5F8",
   "theme_color": "#4B165A",
   "icons": [
     {
@@ -22,7 +22,7 @@
       "purpose": "any maskable"
     }
   ],
-  "id": "./?app=pdvmix",
+  "id": "./",
   "display_override": [
     "standalone",
     "minimal-ui"
