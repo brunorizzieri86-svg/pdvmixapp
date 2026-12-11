@@ -13,8 +13,8 @@
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="assets/icons/icon-192.png">
 <link rel="apple-touch-icon" href="assets/icons/icon-192.png">
-<!-- PDVMix PWA v1.26.0 — White Premium UI -->
-<title>PDVMix — Gestão para negócios de alimentação</title>
+<!-- PDVMix PWA v1.26.1 — White Premium UI FIXED -->
+<title>PDVMix v1.26.1 — Gestão para negócios de alimentação</title>
 <style>
 :root{
   --p:#4B165A;--pd:#35103F;--m:#A8117F;--g:#51B82F;--gd:#37991D;--o:#FF9F0A;
@@ -880,7 +880,7 @@ details summary{font-size:11px;font-weight:800;color:var(--p);margin-top:9px;cur
 @media(prefers-reduced-motion:reduce){.btn,.pay{transition:none}.btn:active:not(:disabled),.pay:active{transform:none}}
 
 
-/* ===== v1.26.0 — WHITE PREMIUM UI / CANTINHO DO AÇAÍ ===== */
+/* ===== v1.26.1 — WHITE PREMIUM UI / CANTINHO DO AÇAÍ ===== */
 body:not(.meal-business):not(.rental-business):not(.freight-business):not(.invest-business){
   --bg:#F8F7FA;--surface:#FFFFFF;--text:#211B26;--muted:#756D7A;--line:#ECE8EF;
   --shadow:0 10px 30px rgba(67,33,76,.08);
@@ -952,7 +952,207 @@ nav button.on>span:last-child{margin-top:-8px!important}
   .cart-table-head,.cart-line.cart-standard{grid-template-columns:minmax(0,1.25fr) 56px 82px 66px;gap:4px}.cart-table-head{font-size:6.5px}.cart-product-name b{font-size:9.8px}.cart-unit,.cart-line-total{font-size:8.4px}.qbtn{width:25px;height:25px}
 }
 
+
+/* ===== PDVMix v1.27.0 — CANTINHO DO AÇAÍ PREMIUM WHITE ===== */
+body:not(.meal-business):not(.rental-business):not(.freight-business):not(.invest-business){
+  --bg:#FBFAFC;--surface:#FFFFFF;--text:#251B29;--muted:#776D7D;--line:#ECE7EF;
+  --shadow:0 12px 34px rgba(69,39,76,.075);
+  background:
+    radial-gradient(circle at 8% 8%,rgba(168,17,127,.035),transparent 23%),
+    linear-gradient(180deg,#FFF 0%,#FBFAFC 58%,#F8F5FA 100%);
+}
+body:not(.meal-business):not(.rental-business):not(.freight-business):not(.invest-business) .topbar{
+  background:#fff!important;border-bottom:1px solid #F0ECF2!important;
+  box-shadow:0 8px 30px rgba(65,43,72,.045)!important;
+}
+body:not(.meal-business):not(.rental-business):not(.freight-business):not(.invest-business) main{
+  max-width:1180px;margin-inline:auto;
+}
+.acai-premium-hero{
+  min-height:230px!important;padding:30px 24px 70px!important;
+  display:grid;grid-template-columns:minmax(0,1fr) 220px;align-items:center;
+  background:
+    radial-gradient(circle at 88% 30%,rgba(255,255,255,.22),transparent 26%),
+    linear-gradient(132deg,#581463 0%,#79177A 48%,#A8117F 100%)!important;
+  border-radius:0 0 34px 34px!important;
+}
+.acai-premium-hero:before{
+  content:'';position:absolute;left:-7%;right:35%;bottom:-65px;height:150px;
+  border-radius:50%;background:rgba(255,255,255,.07);transform:rotate(-7deg)
+}
+.acai-premium-hero .hero-copy{position:relative;z-index:2}
+.acai-premium-hero h1{font-size:44px!important;letter-spacing:-.05em!important;line-height:1!important}
+.acai-premium-hero p{font-size:14px!important;margin-top:8px!important}
+.acai-premium-hero .progress{position:relative;max-width:520px;height:12px!important;margin-top:17px!important}
+.acai-premium-hero .progress span{
+  position:absolute;right:8px;top:50%;transform:translateY(-50%);
+  font-size:9px;font-weight:950;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.2)
+}
+.hero-art{position:relative;z-index:2;height:170px;display:flex;align-items:center;justify-content:center}
+.hero-art img{width:170px;height:170px;object-fit:contain;filter:drop-shadow(0 18px 28px rgba(40,8,44,.28))}
+.acai-action-panel{margin-top:-48px!important;padding:20px!important;border-radius:30px!important}
+.action-grid{grid-template-columns:repeat(4,minmax(0,1fr))!important}
+.action{
+  min-height:118px!important;border-radius:24px!important;
+  background:linear-gradient(180deg,#fff 0%,#FFFEFF 100%)!important;
+  border:1px solid #EEE8F1!important;
+  box-shadow:0 1px 0 rgba(255,255,255,.9) inset,0 12px 26px rgba(55,37,62,.075)!important;
+}
+.action .circle{width:62px!important;height:62px!important;border-radius:21px!important}
+.action span{font-size:12.5px!important;color:#2A202E}
+.action:nth-child(1) .circle{background:linear-gradient(145deg,#F8E7FA,#F1D6F5)!important;color:#781884}
+.action:nth-child(2) .circle{background:linear-gradient(145deg,#ECF9E9,#DDF6D8)!important;color:#26921E}
+.action:nth-child(3) .circle{background:linear-gradient(145deg,#EAF3FF,#DCEBFF)!important;color:#2674D8}
+.action:nth-child(4) .circle{background:linear-gradient(145deg,#FFF5E5,#FFEBCD)!important;color:#D07D00}
+.action:nth-child(5) .circle{background:linear-gradient(145deg,#EAF3FF,#E4F0FF)!important;color:#2674D8}
+.action:nth-child(6) .circle{background:linear-gradient(145deg,#FCEAF7,#F8DDF1)!important;color:#C21C8D}
+.action:nth-child(7) .circle{background:linear-gradient(145deg,#FFF0F1,#FFE4E7)!important;color:#D83948}
+.cash-quick{
+  margin-top:20px!important;background:linear-gradient(180deg,#fff,#FFFEFD)!important;
+  border-radius:24px!important;border:1px solid #F0DFC8!important;
+  box-shadow:0 11px 28px rgba(66,45,72,.065)!important;
+}
+.cash-quick.is-open{border-color:#CBE7C4!important;background:linear-gradient(135deg,#F8FFF5,#fff)!important}
+.cash-quick-icon{background:linear-gradient(145deg,#EAF3FF,#DCEBFF)!important}
+.cash-quick-go{font-size:28px!important;line-height:1;color:#6C1A77!important}
+.acai-summary-cards .card{
+  position:relative;overflow:hidden;min-height:118px;
+  background:linear-gradient(155deg,#fff 0%,#FDFCFE 100%)!important
+}
+.acai-summary-cards .card:after{
+  content:'';position:absolute;right:-15px;bottom:-24px;width:90px;height:64px;
+  border-radius:50%;background:linear-gradient(135deg,rgba(168,17,127,.07),rgba(100,70,180,.025))
+}
+.acai-summary-cards .metric b{font-size:27px!important}
+.acai-chart-card{background:linear-gradient(180deg,#fff,#FDFBFE)!important}
+
+/* Venda / catálogo */
+#screen-pdv .subhead{padding:2px 2px 4px}
+#screen-pdv .subhead h1{font-size:26px!important}
+#screen-pdv .weight-toolbar{
+  padding:10px;border:1px solid #EEE9F0;border-radius:20px;background:#fff;
+  box-shadow:0 8px 22px rgba(65,42,71,.05)
+}
+#screen-pdv .weight-main{
+  border-radius:15px!important;background:linear-gradient(135deg,#6B1B78,#A8117F)!important;
+  box-shadow:0 9px 20px rgba(75,22,90,.18)!important
+}
+.search{background:#fff!important;border:1px solid #ECE7EF!important;box-shadow:0 8px 20px rgba(64,40,70,.045)!important}
+.chips{padding:2px 1px 10px!important}.chip{background:#fff!important;border-color:#ECE7EF!important}
+.chip.on{background:linear-gradient(135deg,#6A1978,#A8117F)!important;color:#fff!important}
+.product{
+  min-height:176px!important;border-radius:24px!important;padding:13px!important;
+  box-shadow:0 11px 26px rgba(55,38,61,.07)!important;
+  transition:transform .14s ease,box-shadow .14s ease!important
+}
+.product:hover{transform:translateY(-2px);box-shadow:0 15px 32px rgba(55,38,61,.10)!important}
+.product .thumb{
+  height:95px!important;border-radius:19px!important;
+  background:linear-gradient(145deg,#FBF7FC,#F8F5FA)!important
+}
+.product .thumb img{object-fit:contain!important;padding:3px}
+.product b{font-size:13.5px!important}.product .price{font-size:18px!important;color:#64156F!important}
+
+/* Pedido alinhado */
+.cart{border-radius:28px!important;padding:18px!important}
+.cart-title b{font-size:21px!important}.cart-title .badge{background:#F8EAF9!important;color:#651470!important}
+.cart-cust{min-height:50px;background:#FEFCFF!important;border:1.5px dashed #E3D4E7!important}
+.cart-table-head{
+  background:#FAF8FB;border:1px solid #EFEAF1;border-radius:12px 12px 0 0;
+  padding:9px 8px!important;border-bottom:1px solid #EDE8EF!important
+}
+.cart-line.cart-standard{
+  padding:13px 8px!important;background:#fff;
+  border-left:1px solid #F0ECF2;border-right:1px solid #F0ECF2
+}
+.cart-line.cart-standard:last-child{border-radius:0 0 12px 12px}
+.cart-product-name b{font-weight:950!important}
+.qbtn{background:#FAF5FB!important;border:1px solid #EEE6F0!important;color:#72177D!important}
+.total-row.grand{
+  background:linear-gradient(135deg,#671773,#A8117F)!important;
+  border-radius:17px!important;box-shadow:0 12px 25px rgba(75,22,90,.19)!important
+}
+.payment-grid{grid-template-columns:repeat(2,1fr)!important;gap:9px!important}
+.pay{
+  min-height:52px!important;border-radius:17px!important;font-size:12px!important;
+  box-shadow:0 8px 18px rgba(59,41,65,.055)!important
+}
+.pay.on{
+  color:#fff!important;background:linear-gradient(135deg,#701A7D,#B2188C)!important;
+  border-color:#7F2389!important;box-shadow:0 10px 22px rgba(75,22,90,.22)!important
+}
+.payment-detail{background:linear-gradient(180deg,#FFFEFF,#FCFAFD)!important}
+.quick-cash button{min-height:38px;background:#fff!important;border:1px solid #E9E2EC!important;color:#63156E!important}
+.change-line{background:linear-gradient(135deg,#EEFAE9,#E5F9DE)!important}
+
+/* Listas, Estoque, Caixa, Financeiro, Cadastros */
+.row,.stock-card,.cadastro-card,.card{
+  background:#fff!important;border-color:#ECE7EF!important
+}
+.stock-summary .card,.fin-kpis .card,.cards .card{
+  box-shadow:0 10px 26px rgba(57,39,63,.06)!important
+}
+.stock-card{padding:16px!important}.stock-card .product-thumb{width:54px!important;height:54px!important;border-radius:17px!important}
+.stock-main-actions .btn{border-radius:13px!important}
+.finance-status .metric:before{border-radius:5px}
+.cadastro-grid{gap:13px!important}
+.cadastro-card{
+  min-height:155px;padding:22px!important;border-radius:24px!important;
+  transition:transform .14s ease,box-shadow .14s ease
+}
+.cadastro-card:hover{transform:translateY(-2px);box-shadow:0 15px 32px rgba(55,38,61,.09)!important}
+.cadastro-card .r-icon{width:58px!important;height:58px!important;border-radius:19px!important}
+.cadastro-card p{font-size:11.5px!important;line-height:1.5!important}
+.sheet{background:#fff!important;box-shadow:0 -22px 60px rgba(35,22,40,.18)!important}
+.x{background:#F6F3F7!important}
+
+/* Venda concluída */
+.premium-sale-success{padding:20px 5px 10px!important}
+.premium-sale-success .ok{
+  width:86px!important;height:86px!important;border-radius:30px!important;
+  background:linear-gradient(145deg,#E8FBE2,#D7F5CD)!important;
+  color:#23941B!important;box-shadow:0 12px 28px rgba(52,150,38,.14)
+}
+.sale-kicker{margin:10px 0 2px;font-size:18px;font-weight:950;color:#2A202E}
+.sale-meta{font-size:11px;color:var(--muted);margin-top:5px}
+.premium-sale-success .big-total{font-size:42px!important;color:#64156F!important}
+.premium-sale-success .change{
+  background:linear-gradient(145deg,#EFFBEA,#E2F8D9)!important;border:1px solid #CDE9C3;
+  margin-top:16px!important
+}
+
+/* Navegação premium sem alterar posições */
+nav{min-height:88px!important;padding-top:13px!important}
+nav .inner{max-width:820px!important}
+nav button{font-size:9px!important}
+nav .nic{width:39px!important;height:37px!important}
+nav button.on .nic{
+  width:54px!important;height:54px!important;border-radius:50%!important;
+  transform:translateY(-14px)!important;
+  background:linear-gradient(145deg,#791A83,#B51691)!important
+}
+nav button.on>span:last-child{margin-top:-10px!important;font-weight:950!important}
+
+@media(max-width:699px){
+  .acai-premium-hero{grid-template-columns:1fr 118px;min-height:205px!important;padding:25px 16px 64px!important}
+  .hero-art{height:112px}.hero-art img{width:112px;height:112px}
+  .acai-premium-hero h1{font-size:36px!important}
+  .acai-action-panel{padding:14px!important;border-radius:26px!important}
+  .action-grid{grid-template-columns:repeat(3,1fr)!important;gap:10px!important}
+  .action{min-height:106px!important;border-radius:21px!important}
+  .action .circle{width:54px!important;height:54px!important;border-radius:18px!important}
+  .product-grid{gap:10px!important}.product{min-height:158px!important}.product .thumb{height:82px!important}
+  .cart{padding:14px!important}
+}
+@media(max-width:390px){
+  .acai-premium-hero{grid-template-columns:1fr 92px}.hero-art img{width:90px;height:90px}
+  .acai-premium-hero h1{font-size:32px!important}
+  .action{min-height:98px!important}.action .circle{width:48px!important;height:48px!important}
+  .action span{font-size:10.5px!important}
+}
+
 </style>
+<meta name="pdvmix-build" content="1.27.0-cantinho-acai-premium">
 </head>
 <body>
 <div id="offlineBanner">Você está offline — o PDVMix continua funcionando normalmente.</div>
@@ -2138,7 +2338,7 @@ async function diagCopy(){
 }
 function diagWhats(){window.open('https://wa.me/?text='+encodeURIComponent(window._diagText||''),'_blank')}
 
-const APP_VERSION='1.25.0';
+const APP_VERSION='1.27.0';
 const TUTORIAL_VERSION='8';
 const TUT_DONE_KEY='pdvmix_tutorial_done_v'+TUTORIAL_VERSION;
 const TUT_STEP_KEY='pdvmix_tutorial_step_v'+TUTORIAL_VERSION;
@@ -3080,7 +3280,51 @@ function openPrimaryAlerts(){if(isInvestMode()){goTab('mercado');return}if(isFre
 function goTab(tab){if(isInvestMode()&&!['inicio','simulador','estrategia','carteira','mercado','ajustes'].includes(tab))tab='inicio';if(isFreightMode()&&!FM_TABS.includes(tab))tab='inicio';if(isMealMode()&&['pdv','estoque','caixa','cadastros','fornecedores','receber','cardapio'].includes(tab))tab=tab==='cardapio'?'marmitas':tab==='receber'?'financeiro':'inicio';if(isRentalMode()&&['pdv','estoque','caixa','cadastros','fornecedores','receber','cardapio','marmitas','pedidos'].includes(tab))tab='inicio';currentTab=tab;document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));const scr=$('screen-'+tab);if(scr)scr.classList.add('active');const navTab=(isMealMode()||isRentalMode()||isFreightMode()||isInvestMode())?tab:((['clientes','fornecedores','cardapio','marmitas'].includes(tab)?'cadastros':['receber'].includes(tab)?'financeiro':tab));document.querySelectorAll('#mainNav button').forEach(b=>b.classList.toggle('on',b.dataset.tab===navTab));const map=isInvestMode()?{inicio:renderInvestDashboard,simulador:renderInvSim,estrategia:renderInvStrategy,carteira:renderInvPortfolio,mercado:renderInvMarket,ajustes:renderInvAdjustments}:isFreightMode()?fmTabMap():isRentalMode()?{inicio:renderRentalDashboard,reservas:renderBookings,agenda:renderRentalAgenda,clientes:renderCustomers,financeiro:renderRentalFinance,ajustes:renderRentalAdjustments}:isMealMode()?{inicio:renderMealDashboard,pedidos:renderMealOrders,agenda:renderMealAgenda,marmitas:renderMarmitas,financeiro:renderMealFinance,clientes:renderCustomers,ajustes:renderMealAdjustments}:{inicio:renderDashboard,pdv:renderPDV,estoque:renderStock,cardapio:renderMenu,marmitas:renderMarmitas,financeiro:renderFinance,clientes:renderCustomers,caixa:renderCash,receber:renderReceivables,cadastros:renderCadastros,fornecedores:renderSuppliers,ajustes:renderAdjustments};(map[tab]||map.inicio)();setTimeout(enhanceNumericMasks,0);window.scrollTo({top:0,behavior:'smooth'})}
 function openFinance(section='overview'){window._financeSection=section;goTab('financeiro')}
 function daySales(d=today()){return DB.sales.filter(s=>ymd(s.date)===d)}function salesTotal(list){return list.reduce((a,s)=>a+Number(s.total||0),0)}
-function renderDashboard(){const sales=daySales(),total=salesTotal(sales),goal=Number(DB.store.goal||0),low=DB.products.filter(p=>p.trackStock&&Number(p.stock)<=Number(p.min)),over=DB.receivables.filter(r=>r.status==='open'&&r.due<today()),pay=DB.purchases.filter(x=>x.status==='pending').reduce((a,x)=>a+Number(x.total||0),0)+DB.expenses.filter(x=>x.status==='pending').reduce((a,x)=>a+Number(x.amount||0),0);const days=[...Array(7)].map((_,i)=>{const d=new Date();d.setDate(d.getDate()-(6-i));return ymd(d)}),vals=days.map(d=>salesTotal(daySales(d))),max=Math.max(1,...vals);$('screen-inicio').innerHTML=`<div class="hero"><div class="eyebrow">Vendas de hoje</div><h1>${money(total)}</h1><p>${sales.length} pedido(s) • Meta ${money(goal)}</p><div class="progress"><i style="width:${Math.min(100,goal?total/goal*100:0)}%"></i></div></div><div class="action-panel"><div class="action-grid">${action('pdv','cart','purple','Nova venda')}${action('estoque','box','green','Estoque')}${action('caixa','receipt','blue','Caixa')}${action('cardapio','menu','orange','Cardápio')}<button class="action" onclick="openFinance('overview')"><div class="circle blue">${ic('money',22)}</div><span>Financeiro</span></button>${action('clientes','users','pink','Clientes')}${action('cadastros','menu','red','Cadastros')}</div></div><div class="cash-quick ${cashOpen()?'is-open':'is-closed'}" onclick="goTab('caixa')"><div class="cash-quick-icon">${ic('receipt',24)}</div><div class="grow"><b>${cashOpen()?'Caixa aberto':'Caixa fechado'}</b><p>${cashOpen()?'Acesse saldo, entradas, saídas e fechamento.':'Abra o caixa antes de iniciar o atendimento para conciliação completa.'}</p></div><span class="cash-quick-go">Abrir caixa ›</span></div><div class="sec-head"><h2>Resumo rápido</h2></div><div class="cards"><div class="card metric"><small>Ticket médio</small><b>${money(sales.length?total/sales.length:0)}</b><em>vendas de hoje</em></div><div class="card metric"><small>Estoque crítico</small><b>${low.length}</b><em>item(ns) no mínimo</em></div><div class="card metric"><small>Financeiro pendente</small><b>${money(pay)}</b><em>contas a pagar</em></div></div><div class="sec-head"><h2>Vendas dos últimos 7 dias</h2><button onclick="openFinance('overview')">Ver financeiro</button></div><div class="card"><div class="chart">${days.map((d,i)=>`<div class="bar" style="height:${Math.max(5,vals[i]/max*100)}%" title="${money(vals[i])}"><small>${new Date(d+'T12:00:00').toLocaleDateString('pt-BR',{weekday:'short'}).slice(0,3)}</small></div>`).join('')}</div></div><div class="sec-head"><h2>Alertas do dia</h2></div><div class="card">${low.slice(0,4).map(p=>alertRow('box','orange',`${esc(p.name)} com estoque baixo`,`${p.stock} ${esc(p.unit)} • mínimo ${p.min}`)).join('')}${over.slice(0,3).map(r=>alertRow('money','red',`Recebimento atrasado`,`${esc(customerName(r.customerId))} • ${money(r.amount)} • ${dateBR(r.due)}`)).join('')||(!low.length&&!over.length?`<div class="empty" style="padding:18px"><b>Tudo em ordem</b><span>Nenhum alerta crítico agora.</span></div>`:'')}</div>`;loadAllProductImages()}
+function renderDashboard(){
+ const sales=daySales(),total=salesTotal(sales),goal=Number(DB.store.goal||0),
+ low=DB.products.filter(p=>p.trackStock&&Number(p.stock)<=Number(p.min)),
+ over=DB.receivables.filter(r=>r.status==='open'&&r.due<today()),
+ pay=DB.purchases.filter(x=>x.status==='pending').reduce((a,x)=>a+Number(x.total||0),0)+DB.expenses.filter(x=>x.status==='pending').reduce((a,x)=>a+Number(x.amount||0),0);
+ const days=[...Array(7)].map((_,i)=>{const d=new Date();d.setDate(d.getDate()-(6-i));return ymd(d)}),
+ vals=days.map(d=>salesTotal(daySales(d))),max=Math.max(1,...vals),pct=Math.min(100,goal?total/goal*100:0);
+ $('screen-inicio').innerHTML=`
+ <div class="hero acai-premium-hero">
+   <div class="hero-copy">
+     <div class="eyebrow">Vendas de hoje</div>
+     <h1>${money(total)}</h1>
+     <p>${sales.length} pedido(s) • Meta ${money(goal)}</p>
+     <div class="progress"><i style="width:${pct}%"></i><span>${Math.round(pct)}%</span></div>
+   </div>
+   <div class="hero-art"><img src="assets/acai-logo.png" alt="Cantinho do Açaí"></div>
+ </div>
+ <div class="action-panel acai-action-panel">
+   <div class="action-grid">
+     ${action('pdv','cart','purple','Nova venda')}
+     ${action('estoque','box','green','Estoque')}
+     ${action('caixa','receipt','blue','Caixa')}
+     ${action('cardapio','menu','orange','Cardápio')}
+     <button class="action" onclick="openFinance('overview')"><div class="circle blue">${ic('money',22)}</div><span>Financeiro</span></button>
+     ${action('clientes','users','pink','Clientes')}
+     ${action('cadastros','menu','red','Cadastros')}
+   </div>
+ </div>
+ <div class="cash-quick ${cashOpen()?'is-open':'is-closed'}" onclick="goTab('caixa')">
+   <div class="cash-quick-icon">${ic('receipt',24)}</div>
+   <div class="grow"><b>${cashOpen()?'Caixa aberto':'Caixa fechado'}</b><p>${cashOpen()?'Acesse saldo, entradas, saídas e fechamento.':'Abra o caixa antes de iniciar o atendimento para conciliação completa.'}</p></div>
+   <span class="cash-quick-go">›</span>
+ </div>
+ <div class="sec-head"><h2>Resumo rápido</h2></div>
+ <div class="cards acai-summary-cards">
+   <div class="card metric"><small>Vendas hoje</small><b>${money(total)}</b><em>${sales.length} pedido(s)</em></div>
+   <div class="card metric"><small>Ticket médio</small><b>${money(sales.length?total/sales.length:0)}</b><em>média de hoje</em></div>
+   <div class="card metric"><small>Estoque crítico</small><b>${low.length}</b><em>item(ns) no mínimo</em></div>
+ </div>
+ <div class="sec-head"><h2>Vendas dos últimos 7 dias</h2><button onclick="openFinance('overview')">Ver financeiro</button></div>
+ <div class="card acai-chart-card"><div class="chart">${days.map((d,i)=>`<div class="bar" style="height:${Math.max(5,vals[i]/max*100)}%" title="${money(vals[i])}"><small>${new Date(d+'T12:00:00').toLocaleDateString('pt-BR',{weekday:'short'}).slice(0,3)}</small></div>`).join('')}</div></div>
+ <div class="sec-head"><h2>Alertas do dia</h2></div>
+ <div class="card">${low.slice(0,4).map(p=>alertRow('box','orange',`${esc(p.name)} com estoque baixo`,`${p.stock} ${esc(p.unit)} • mínimo ${p.min}`)).join('')}${over.slice(0,3).map(r=>alertRow('money','red',`Recebimento atrasado`,`${esc(customerName(r.customerId))} • ${money(r.amount)} • ${dateBR(r.due)}`)).join('')||(!low.length&&!over.length?`<div class="empty" style="padding:18px"><b>Tudo em ordem</b><span>Nenhum alerta crítico agora.</span></div>`:'')}</div>`;
+ loadAllProductImages()
+}
 function action(tab,ico,cl,label){return `<button class="action" onclick="goTab('${tab}')"><div class="circle ${cl}">${ic(ico,22)}</div><span>${label}</span></button>`}function alertRow(ico,cl,t,s){return `<div class="alert"><div class="ico ${cl}">${ic(ico,20)}</div><div><b>${t}</b><p>${s}</p></div></div>`}
 function categoriesHTML(){const cats=DB.categories.filter(c=>isMealMode()||c.id!=='marmita');return `<button class="chip ${pdvCategory==='todos'?'on':''}" onclick="setPdvCat('todos')">Todos</button>`+cats.map(c=>`<button class="chip ${pdvCategory===c.id?'on':''}" onclick="setPdvCat('${c.id}')">${esc(c.name)}</button>`).join('')}
 function setPdvCat(c){pdvCategory=c;renderPDV()}function setPdvSearch(v){pdvSearch=v.toLowerCase();renderPDVProductsOnly()}
@@ -3253,7 +3497,7 @@ async function quickAddCartCustomer(){const name=$('qcName').value.trim();if(!na
 function cartTotal(){return cart.reduce((a,i)=>a+i.price*i.qty,0)}
 function renderCart(){const h=$('pdvCart');if(!h)return;const total=cartTotal(),saving=cartComboSavings(),received=parseMoneyInput(cashReceived||0),change=received-total;h.innerHTML=`<div class="cart-title"><b>Pedido</b><span class="badge">${cart.length} linha(s)</span></div>${cartCustomerChipHTML()}${cart.length?`<div class="cart-table-head"><span>Item</span><span>Valor unit.</span><span>Qtd.</span><span>Subtotal</span></div>`:''}<div class="cart-items">${cart.length?cart.map((i,idx)=>i.type==='weighted'?`<div class="cart-line weighted-line"><div><b>${esc(i.name)}</b><small>${Number(i.netG||0).toFixed(0)} g líquido • ${money(i.pricePerKg)}/kg • ${money(i.price)}</small><div class="weighted-actions"><button class="edit" onclick="openAdvancedWeightSale('${i.weightProfileId||''}',${idx})">Editar pesagem</button><button class="remove" onclick="removeCartLine(${idx})">Remover</button></div></div><span class="selfservice-chip">${ic('scale',12)} PESO</span></div>`:i.type==='selfservice'?`<div class="cart-line weighted-line scale-simple-line"><div><b>${esc(i.name)}</b><small>Valor informado pela balança • <b>${money(i.price)}</b></small><div class="weighted-actions"><button class="edit" onclick="openWeightSale('${i.weightProfileId||''}',${idx})">Editar valor</button><button class="remove" onclick="removeCartLine(${idx})">Remover</button></div></div><span class="selfservice-chip value">${ic('scale',12)} BALANÇA</span></div>`:`<div class="cart-line cart-standard"><div class="cart-product-name"><b>${esc(i.name)}</b><small>${i.combo&&i.regularPrice>i.price?`Avulso ${money(i.regularPrice)}`:esc(catName(DB.products.find(p=>p.id===i.productId)?.category||''))}</small></div><div class="cart-unit">${money(i.price)}</div><div class="qty"><button class="qbtn" onclick="changeQty('${i.productId}',-1)">−</button><b>${i.qty}</b><button class="qbtn" onclick="changeQty('${i.productId}',1)">+</button></div><div class="cart-line-total">${money(Number(i.price||0)*Number(i.qty||0))}</div></div>`).join(''):`<div class="empty" style="padding:24px 8px"><b>Pedido vazio</b><span>Adicione produtos ou informe o valor do self-service.</span></div>`}</div><div class="totals"><div class="total-row"><span>Subtotal</span><b>${money(total)}</b></div>${saving>0?`<div class="total-row"><span>Economia em combos</span><b style="color:var(--g)">-${money(saving)}</b></div>`:''}<div class="total-row grand"><span>Total</span><span>${money(total)}</span></div></div>${backdateCartHTML()}<div class="payment-grid">${[['pix','Pix'],['credito','Crédito'],['debito','Débito'],['dinheiro','Dinheiro'],['fiado','Fiado']].map(([p,l])=>`<button class="pay ${selectedPayment===p?'on':''}" onclick="setPayment('${p}')">${l}</button>`).join('')}</div>${selectedPayment==='dinheiro'?`<div class="payment-detail"><div class="field" style="margin:0"><label>Valor recebido em dinheiro</label><input class="input" id="cashReceived" inputmode="decimal" placeholder="R$ 20,00" value="${cashReceived?moneyFieldValue(cashReceived):''}" oninput="updateCashReceived(this.value)"></div><div class="quick-cash">${quickCashOptions(total).map((v,i)=>`<button onclick="setCashQuick(${v})">${i===0?'Valor exato':money(v)}</button>`).join('')}</div><div class="change-line ${received>0&&change<0?'negative':''}" id="cashChangeLine"><span>Troco a devolver</span><b id="cashChange">${money(Math.max(0,change))}</b></div></div>`:''}<button class="btn green block" style="margin-top:12px" ${cart.length?'':'disabled'} onclick="finalizeSale()">${ic('check',18)} Finalizar venda</button>`;setTimeout(enhanceNumericMasks,0)}
 function finalizeSale(){if(!cart.length)return;if(selectedPayment==='dinheiro'){const received=parseMoneyInput(cashReceived||0);if(!isFinite(received)||received<cartTotal()){toast('Informe um valor recebido igual ou maior que o total.');return}}if(selectedPayment==='fiado'&&!selectedCustomer){toast('Selecione um cliente para venda fiado.');return}if(selectedPayment==='fiado'){showSheet('Venda fiado',`<div class="field"><label>Vencimento</label><input class="input" type="date" id="fiadoDue" value="${fmtInputDate(Date.now()+7*86400000)}"></div><div class="install-note">Será criada uma conta a receber vinculada ao cliente.</div>`,`<button class="btn gray" onclick="closeSheet()">Cancelar</button><button class="btn green" onclick="commitSale($('fiadoDue').value)">Confirmar</button>`)}else commitSale('')}
-async function commitSale(due){const req=saleStockRequirements();for(const [id,q] of Object.entries(req)){const p=DB.products.find(x=>x.id===id);if(p&&p.trackStock&&Number(q)>Number(p.stock||0)){closeSheet();toast(`Estoque insuficiente: ${p.name}`);return}}const total=cartTotal(),received=selectedPayment==='dinheiro'?parseMoneyInput(cashReceived||0):0,change=selectedPayment==='dinheiro'?Math.max(0,received-total):0,sale={id:uid(),number:DB.nextSale++,date:saleDateISO(),items:cart.map(x=>({...x,cost:Number(x.cost||0),regularPrice:Number(x.regularPrice||x.price),discountAmount:Math.max(0,Number(x.regularPrice||x.price)-Number(x.price||0))})),total,payment:selectedPayment,paymentDetail:selectedPayment==='dinheiro'?{received,change}:null,customerId:selectedCustomer||'',operator:getAuth()?.email||''};const undo=[];DB.sales.push(sale);undo.push(()=>{DB.sales.pop()});if(isAcaiMode()&&DB.settings.loyalty?.active&&sale.customerId){const lc=DB.customers.find(x=>x.id===sale.customerId);if(lc){const minP=Number(DB.settings.loyalty.minPurchase||0);if(total>=minP){lc.loyaltyStamps=Number(lc.loyaltyStamps||0)+1;if(!Array.isArray(lc.loyaltyHistory))lc.loyaltyHistory=[];lc.loyaltyHistory.unshift({id:uid(),date:sale.date,saleId:sale.id,saleNumber:sale.number,amount:total,stampNumber:lc.loyaltyStamps});undo.push(()=>{lc.loyaltyStamps=Number(lc.loyaltyStamps||0)-1;lc.loyaltyHistory.shift()})}}}for(const [id,q] of Object.entries(req)){const p=DB.products.find(x=>x.id===id);if(p&&p.trackStock){p.stock=Number(p.stock||0)-Number(q);DB.stockMoves.push({id:uid(),productId:p.id,type:'sale',qty:-Number(q),date:sale.date,ref:sale.id});undo.push(()=>{p.stock=Number(p.stock||0)+Number(q);DB.stockMoves.pop()})}}if(selectedPayment==='fiado'){DB.receivables.push({id:uid(),saleId:sale.id,customerId:selectedCustomer,amount:total,due,status:'open',createdAt:today()});undo.push(()=>DB.receivables.pop())}const open=saleIsBackdated()?null:cashOpen();if(open){DB.cashMoves.push({id:uid(),sessionId:open.id,type:'sale',amount:total,payment:selectedPayment,date:sale.date,desc:`Venda #${sale.number}`,paymentDetail:sale.paymentDetail});undo.push(()=>DB.cashMoves.pop())}try{await persistDB()}catch(e){console.error('Falha ao salvar a venda:',e);for(let i=undo.length-1;i>=0;i--)undo[i]();toast('Não foi possível salvar a venda. Verifique o espaço de armazenamento do aparelho e tente novamente.');return}closeSheet();const weightItems=sale.items.filter(i=>i.type==='weighted'||i.type==='selfservice'),weightHTML=weightItems.length?`<div class="weight-sale-summary"><b>Self-service</b>${weightItems.map(i=>i.type==='weighted'?`<p>${esc(i.name)} • bruto ${Number(i.weightGrossG||0).toFixed(0)} g − tara ${Number(i.tareG||0).toFixed(0)} g = <b>${Number(i.netG||0).toFixed(0)} g</b> • ${money(i.price)}</p>`:`<p>${esc(i.name)} • valor da balança: <b>${money(i.price)}</b></p>`).join('')}</div>`:'';cart=[];selectedCustomer='';cashReceived='';const changeHTML=selectedPayment==='dinheiro'?`<div class="change"><small>Troco a devolver</small><b>${money(change)}</b><div style="font-size:10px;margin-top:3px">Recebido ${money(received)}</div></div>`:'';showSheet('Venda concluída',`<div class="sale-success"><div class="ok">${ic('check',30)}</div><div class="big-total">${money(total)}</div><div style="font-size:11px;color:var(--muted);margin-top:4px">Venda #${sale.number} • ${paymentLabel(selectedPayment)}</div>${weightHTML}${changeHTML}</div>`,`<button class="btn gray" onclick="closeSheet();goTab('pdv')">Fechar pedido</button><button class="btn green" onclick="closeSheet();goTab('inicio')">Início</button>`)}
+async function commitSale(due){const req=saleStockRequirements();for(const [id,q] of Object.entries(req)){const p=DB.products.find(x=>x.id===id);if(p&&p.trackStock&&Number(q)>Number(p.stock||0)){closeSheet();toast(`Estoque insuficiente: ${p.name}`);return}}const total=cartTotal(),received=selectedPayment==='dinheiro'?parseMoneyInput(cashReceived||0):0,change=selectedPayment==='dinheiro'?Math.max(0,received-total):0,sale={id:uid(),number:DB.nextSale++,date:saleDateISO(),items:cart.map(x=>({...x,cost:Number(x.cost||0),regularPrice:Number(x.regularPrice||x.price),discountAmount:Math.max(0,Number(x.regularPrice||x.price)-Number(x.price||0))})),total,payment:selectedPayment,paymentDetail:selectedPayment==='dinheiro'?{received,change}:null,customerId:selectedCustomer||'',operator:getAuth()?.email||''};const undo=[];DB.sales.push(sale);undo.push(()=>{DB.sales.pop()});if(isAcaiMode()&&DB.settings.loyalty?.active&&sale.customerId){const lc=DB.customers.find(x=>x.id===sale.customerId);if(lc){const minP=Number(DB.settings.loyalty.minPurchase||0);if(total>=minP){lc.loyaltyStamps=Number(lc.loyaltyStamps||0)+1;if(!Array.isArray(lc.loyaltyHistory))lc.loyaltyHistory=[];lc.loyaltyHistory.unshift({id:uid(),date:sale.date,saleId:sale.id,saleNumber:sale.number,amount:total,stampNumber:lc.loyaltyStamps});undo.push(()=>{lc.loyaltyStamps=Number(lc.loyaltyStamps||0)-1;lc.loyaltyHistory.shift()})}}}for(const [id,q] of Object.entries(req)){const p=DB.products.find(x=>x.id===id);if(p&&p.trackStock){p.stock=Number(p.stock||0)-Number(q);DB.stockMoves.push({id:uid(),productId:p.id,type:'sale',qty:-Number(q),date:sale.date,ref:sale.id});undo.push(()=>{p.stock=Number(p.stock||0)+Number(q);DB.stockMoves.pop()})}}if(selectedPayment==='fiado'){DB.receivables.push({id:uid(),saleId:sale.id,customerId:selectedCustomer,amount:total,due,status:'open',createdAt:today()});undo.push(()=>DB.receivables.pop())}const open=saleIsBackdated()?null:cashOpen();if(open){DB.cashMoves.push({id:uid(),sessionId:open.id,type:'sale',amount:total,payment:selectedPayment,date:sale.date,desc:`Venda #${sale.number}`,paymentDetail:sale.paymentDetail});undo.push(()=>DB.cashMoves.pop())}try{await persistDB()}catch(e){console.error('Falha ao salvar a venda:',e);for(let i=undo.length-1;i>=0;i--)undo[i]();toast('Não foi possível salvar a venda. Verifique o espaço de armazenamento do aparelho e tente novamente.');return}closeSheet();const weightItems=sale.items.filter(i=>i.type==='weighted'||i.type==='selfservice'),weightHTML=weightItems.length?`<div class="weight-sale-summary"><b>Self-service</b>${weightItems.map(i=>i.type==='weighted'?`<p>${esc(i.name)} • bruto ${Number(i.weightGrossG||0).toFixed(0)} g − tara ${Number(i.tareG||0).toFixed(0)} g = <b>${Number(i.netG||0).toFixed(0)} g</b> • ${money(i.price)}</p>`:`<p>${esc(i.name)} • valor da balança: <b>${money(i.price)}</b></p>`).join('')}</div>`:'';cart=[];selectedCustomer='';cashReceived='';const changeHTML=selectedPayment==='dinheiro'?`<div class="change"><small>Troco a devolver</small><b>${money(change)}</b><div style="font-size:10px;margin-top:3px">Recebido ${money(received)}</div></div>`:'';showSheet('Venda concluída',`<div class="sale-success premium-sale-success"><div class="ok">${ic('check',34)}</div><div class="sale-kicker">Venda concluída com sucesso</div><div class="big-total">${money(total)}</div><div class="sale-meta">Venda #${sale.number} • ${paymentLabel(selectedPayment)}</div>${weightHTML}${changeHTML}</div>`,`<button class="btn gray" onclick="closeSheet();goTab('pdv')">Fechar pedido</button><button class="btn green" onclick="closeSheet();goTab('inicio')">Início</button>`)}
 function renderStock(){const visible=DB.products.filter(p=>!p.archived),low=visible.filter(p=>p.trackStock&&p.stock<=p.min).length,totalCost=visible.filter(p=>p.trackStock).reduce((a,p)=>a+Number(p.stock||0)*Number(p.cost||0),0);$('screen-estoque').innerHTML=`<div class="subhead"><div><h1>Estoque</h1><p>Gerencie cadastro, fotos, preços, fornecedores e todas as movimentações dos itens.</p></div><button class="btn primary sm" onclick="openProduct()">${ic('plus',16)} Produto</button></div><div class="stock-summary"><div class="card metric"><small>ITENS CADASTRADOS</small><b>${visible.length}</b><em>ativos no sistema</em></div><div class="card metric ${low?'fin-negative':'fin-positive'}"><small>ESTOQUE CRÍTICO</small><b>${low}</b><em>no mínimo ou abaixo</em></div><div class="card metric fin-purple"><small>VALOR EM ESTOQUE</small><b>${money(totalCost)}</b><em>estimado pelo custo atual</em></div></div><div class="search">${ic('search',18)}<input id="stockSearch" placeholder="Buscar por produto, código ou categoria..." oninput="renderStockList(this.value)"></div><div class="stock-filter-row"><button class="pill on" id="sf-all" onclick="setStockFilter('all')">Todos</button><button class="pill" id="sf-low" onclick="setStockFilter('low')">Estoque baixo</button><button class="pill" id="sf-zero" onclick="setStockFilter('zero')">Sem estoque</button><button class="pill" id="sf-combo" onclick="setStockFilter('combo')">Combos</button></div><div id="stockList" class="list"></div>`;window._stockFilter=window._stockFilter||'all';renderStockList('')}
 function setStockFilter(f){window._stockFilter=f;document.querySelectorAll('.stock-filter-row .pill').forEach(x=>x.classList.remove('on'));const b=$('sf-'+f);if(b)b.classList.add('on');renderStockList($('stockSearch')?.value||'')}
 function renderStockList(q){const h=$('stockList');if(!h)return;const term=(q||'').trim().toLowerCase(),filter=window._stockFilter||'all';let list=DB.products.filter(p=>!p.archived);if(term)list=list.filter(p=>[p.name,p.sku,p.barcode,catName(p.category),p.brand].some(v=>String(v||'').toLowerCase().includes(term)));if(filter==='low')list=list.filter(p=>p.trackStock&&Number(p.stock)<=Number(p.min));if(filter==='zero')list=list.filter(p=>p.trackStock&&Number(p.stock)<=0);if(filter==='combo')list=list.filter(p=>p.category==='combo');h.innerHTML=list.length?list.map(p=>`<div class="row stock-row stock-card"><div class="r-icon product-thumb edit-target" id="rowimg-${p.id}" onclick="openProductManager('${p.id}')" title="Gerenciar produto">${ic(p.category==='combo'?'cart':'box',20)}</div><div class="grow edit-target" onclick="openProductManager('${p.id}')"><div class="stock-title-line"><b>${esc(p.name)}</b>${p.active===false?'<span class="badge danger">Inativo</span>':''}</div><p>${esc(catName(p.category))}${p.sku?` • Cód. ${esc(p.sku)}`:''}${p.brand?` • ${esc(p.brand)}`:''}</p><div class="stock-meta"><span>Venda <b>${money(p.price)}</b></span><span>Custo <b>${money(productUnitCost(p))}</b></span>${p.category!=='combo'?`<span>Mín. <b>${p.min} ${esc(p.unit)}</b></span>`:`<span><b>${comboItemCount(p)} item(ns)</b> no combo</span>`}</div></div><div class="stock-side"><strong class="${p.trackStock&&p.stock<=p.min?'stock low':''}">${p.trackStock?p.stock:'∞'} ${esc(p.unit)}</strong><span class="stock-status">${p.category==='combo'?'estoque pelos componentes':p.trackStock?(p.stock<=0?'sem estoque':p.stock<=p.min?'estoque baixo':'estoque ok'):'sem controle'}</span><div class="stock-main-actions"><button class="btn primary sm" onclick="event.stopPropagation();openProductManager('${p.id}')">${ic('gear',14)} Gerenciar</button><button class="btn gray sm" onclick="event.stopPropagation();openStockMove('${p.id}')">${ic('plus',14)} Movimentar</button></div></div></div>`).join(''):`<div class="empty"><b>Nenhum produto encontrado</b><span>Altere a busca ou o filtro selecionado.</span></div>`;loadAllProductImages()}

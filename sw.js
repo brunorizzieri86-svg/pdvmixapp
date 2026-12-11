@@ -1,55 +1,38 @@
-// PDVMix — Service Worker v1.25.0
-// Estratégia: Network-First.
-// Online: busca sempre a versão publicada no GitHub Pages.
-// Offline: usa a última versão válida armazenada em cache.
-
-const CACHE = 'pdvmix-v1.26.0-white-premium';
-
+// PDVMix — Service Worker v1.27.0 CANTINHO AÇAÍ PREMIUM
+// Network-first com cache offline válido.
+const CACHE = 'pdvmix-v1.27.0-cantinho-acai-premium';
 const CORE_FILES = [
   './index.html',
   './manifest.json',
-  './assets/pdvmix-logo.png',
   './assets/acai-logo.png',
   './assets/icons/icon-192.png',
   './assets/icons/icon-512.png'
 ];
-
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(CORE_FILES)));
   self.skipWaiting();
 });
-
 self.addEventListener('activate', event => {
-  event.waitUntil(
-    caches.keys().then(keys =>
-      Promise.all(keys.filter(key => key.startsWith('pdvmix-') && key !== CACHE).map(key => caches.delete(key)))
-    )
-  );
+  event.waitUntil(caches.keys().then(keys => Promise.all(
+    keys.filter(k => k.startsWith('pdvmix-') && k !== CACHE).map(k => caches.delete(k))
+  )));
   self.clients.claim();
 });
-
 self.addEventListener('fetch', event => {
   if (event.request.method !== 'GET') return;
   const url = new URL(event.request.url);
-  // Não interfere em ViaCEP, Google Maps, OpenStreetMap, WhatsApp ou qualquer recurso externo.
   if (url.origin !== self.location.origin) return;
-  event.respondWith(
-    fetch(event.request, { cache: 'no-cache' })
-      .then(response => {
-        if (response && response.status === 200 && response.type === 'basic') {
-          const copy = response.clone();
-          caches.open(CACHE).then(cache => cache.put(event.request, copy)).catch(() => {});
-        }
-        return response;
-      })
-      .catch(async () => {
-        const cached = await caches.match(event.request);
-        if (cached) return cached;
-        if (event.request.mode === 'navigate') {
-          const fallback = await caches.match('./index.html');
-          if (fallback) return fallback;
-        }
-        return Response.error();
-      })
-  );
+  event.respondWith((async()=>{
+    try{
+      const req = event.request.mode === 'navigate' ? new Request(event.request,{cache:'no-store'}) : event.request;
+      const res = await fetch(req);
+      if(res && res.ok){
+        const copy=res.clone();
+        caches.open(CACHE).then(c=>c.put(event.request,copy)).catch(()=>{});
+      }
+      return res;
+    }catch(e){
+      return (await caches.match(event.request)) || (event.request.mode==='navigate' ? await caches.match('./index.html') : Response.error());
+    }
+  })());
 });
