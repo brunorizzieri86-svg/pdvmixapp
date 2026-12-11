@@ -1,6 +1,6 @@
-// PDVMix — Service Worker v1.28.0 CANTINHO AÇAÍ PAGAMENTO DIVIDIDO
+// PDVMix — Service Worker v1.29.0 CANTINHO AÇAÍ LEGIBILIDADE MOBILE
 // Network-first com cache offline válido.
-const CACHE = 'pdvmix-v1.28.0-cantinho-acai-split';
+const CACHE = 'pdvmix-v1.29.0-cantinho-acai-mobile';
 const CORE_FILES = [
   './index.html',
   './manifest.json',
