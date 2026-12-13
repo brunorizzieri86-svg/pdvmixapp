@@ -1,6 +1,6 @@
-// PDVMix — Service Worker v1.29.0 CANTINHO AÇAÍ LEGIBILIDADE MOBILE
+// PDVMix — Service Worker v1.30.0 CANTINHO AÇAÍ TAMANHO AJUSTÁVEL
 // Network-first com cache offline válido.
-const CACHE = 'pdvmix-v1.29.0-cantinho-acai-mobile';
+const CACHE = 'pdvmix-v1.30.0-cantinho-acai-tamanho';
 const CORE_FILES = [
   './index.html',
   './manifest.json',
