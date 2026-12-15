@@ -1626,8 +1626,63 @@ summary:active,a[href]:active,select:active,label:has(input[type=file]):active{t
 .grp-title:not(:first-child){margin-top:4px;padding-top:9px}
 .acai-action-panel .action{min-height:98px!important;padding-top:9px!important}
 .screen{padding-bottom:120px!important}
+/* v1.36.0 */
+.help-btn{width:42px;height:42px;border-radius:50%;border:1.5px solid #D9C3E3;background:#fff;color:#6B1B78;font-size:20px;font-weight:900;flex:0 0 auto;margin-left:8px;box-shadow:0 6px 14px -8px rgba(75,22,90,.4)}
+.subhead{align-items:flex-start}
+.tip-line{display:flex;gap:10px;align-items:flex-start;background:#FFF8E6;border:1px solid #F3E2B3;color:#7A5A00;border-radius:16px;padding:10px 12px;margin:0 0 12px;font-size:14.5px;line-height:1.35}
+.tip-line span{flex:1}.tip-line button{border:0;background:transparent;font-size:22px;line-height:1;color:#9A7424;padding:0 4px}
+.btn.danger{background:linear-gradient(145deg,#C62839,#E0455A)!important;color:#fff!important;border-color:transparent!important;opacity:1!important}
+.cx-hero b{font-size:34px}
+.cx-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 12px}
+.cx-grid div{background:#fff;border:1px solid #EADCF0;border-radius:18px;padding:12px 14px}
+.cx-grid small{display:block;font-size:12.5px;font-weight:850;color:#7A6B85;text-transform:uppercase;letter-spacing:.05em}
+.cx-grid b{font-size:20px;display:block;margin-top:4px}
+.cx-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 14px}
+.cx-actions button{background:#fff;border:1.5px solid #E5D5EC;border-radius:18px;padding:12px 8px;display:flex;flex-direction:column;align-items:center;gap:2px;box-shadow:0 6px 14px -8px rgba(75,22,90,.35)}
+.cx-actions span{font-size:26px;font-weight:900;line-height:1}.cx-actions b{font-size:17px;color:#4A1259}.cx-actions small{font-size:12.5px;color:#7A6B85}
+.acai-summary-cards{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px!important}
+.acai-summary-cards .card.metric{padding:12px 10px!important;min-height:0!important;border-radius:18px!important}
+.acai-summary-cards .card.metric b{font-size:17px!important;word-break:break-word}
+.acai-summary-cards .card.metric small{font-size:11px!important;letter-spacing:.03em}
+.acai-summary-cards .card.metric em{font-size:11.5px!important}
+.acai-summary-cards .card.metric::after{display:none!important}
+.home-x{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:6px}
+.hx{background:#fff;border:1px solid #EADCF0;border-top:4px solid #CBB8D6;border-radius:18px;padding:12px 14px;min-width:0}
+.hx small{display:block;font-size:12px;font-weight:850;color:#7A6B85;text-transform:uppercase;letter-spacing:.04em}
+.hx b{display:block;font-size:20px;margin:3px 0;color:#2B1635}.hx em{font-size:12.5px;color:#7A6B85;font-style:normal}
+.hx.pos{border-top-color:#2E9E2B}.hx.pos b{color:#1F7A1B}.hx.warn{border-top-color:#E39A10}.hx.warn b{color:#A86A00}.hx.neg{border-top-color:#D9334A}.hx.neg b{color:#C62839}
+.hx-bar{height:8px;background:#EEE6F2;border-radius:99px;overflow:hidden;margin:6px 0}.hx-bar i{display:block;height:100%;background:linear-gradient(90deg,#5B1370,#A8117F)}
+.op-chip{display:flex;align-items:center;justify-content:center;gap:6px;margin:6px auto 10px;padding:9px 16px;border-radius:99px;border:1.5px solid #E5D5EC;background:#fff;color:#6B3F7C;font-size:14.5px;position:relative;z-index:2}
+.op-chip b{color:#4A1259}.op-chip span{opacity:.6}
+.tile-badge{position:absolute;top:6px;right:8px;min-width:22px;height:22px;border-radius:99px;background:#D9334A;color:#fff;font-style:normal;font-size:12.5px;font-weight:900;display:flex;align-items:center;justify-content:center;padding:0 6px}
+.man-card{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:#fff;border:1.5px solid #E5D5EC;border-radius:20px;padding:14px;margin:12px 0}
+.man-card span{font-size:28px}.man-card div{flex:1}.man-card b{display:block;font-size:16px;color:#4A1259}.man-card p{margin:2px 0 0;font-size:13.5px;color:#7A6B85}.man-card i{font-style:normal;font-size:26px;color:#9A7BA8}
+.st-badge{display:inline-block;border-radius:99px;padding:4px 10px;font-size:12.5px;font-weight:900;margin:3px 0}
+.cad-row .badge{min-width:34px;text-align:center}
+.mn-sec{background:#fff;border:1px solid #EADCF0;border-radius:18px;margin:0 0 10px;padding:0 14px}
+.mn-sec summary{list-style:none;display:flex;gap:12px;align-items:center;padding:14px 0;cursor:pointer}
+.mn-sec summary::-webkit-details-marker{display:none}
+.mn-sec summary b{display:block;font-size:16.5px;color:#2B1635}.mn-sec summary small{display:block;font-size:13px;color:#7A6B85;margin-top:2px}
+.mn-e{font-size:26px}
+.mn-item{padding:10px 0;border-top:1px dashed #EADCF0}.mn-item b{font-size:15px;color:#4A1259}.mn-item p{margin:3px 0 0;font-size:14.5px;line-height:1.45;color:#463A50}
+.mn-go{margin:6px 0 14px}
+/* vender mais compacto e sem rolagem lateral */
+#screen-pdv .chips{display:flex!important;flex-wrap:wrap!important;overflow:visible!important;gap:8px!important}
+#screen-pdv .product .thumb{height:70px!important}
+#screen-pdv .product{padding:10px!important}
+.stock-summary{display:grid!important;grid-template-columns:1fr 1fr!important;gap:10px!important}
+.stock-summary .card.metric:last-child{grid-column:1/-1}
+.stock-filter-row{display:flex!important;flex-wrap:wrap!important;overflow:visible!important;gap:8px!important}
+.acai-summary-cards .card.metric b{font-size:15px!important;white-space:nowrap!important}
+.acai-summary-cards .card.metric small{white-space:normal}
+#screen-pdv .chips .chip{min-height:38px!important;padding:5px 13px!important;font-size:14px!important;margin:0!important}
+#screen-pdv .search{min-height:48px!important;height:50px!important;margin-bottom:10px!important}
+#screen-pdv .weight-toolbar{padding:10px!important}
+#screen-pdv .weight-main{font-size:16px!important}
+.cad-row .grow p,.tap-row .grow p,.qm-row .grow p{white-space:normal!important}
+.action-panel .op-chip{margin:2px auto 10px}
 </style>
-<meta name="pdvmix-build" content="1.35.0-pedidos-fechamentos">
+<meta name="pdvmix-build" content="1.36.0-telas-manual">
 </head>
 <body>
 <div id="offlineBanner">Você está offline — o PDVMix continua funcionando normalmente.</div>
@@ -2814,7 +2869,7 @@ async function diagCopy(){
 }
 function diagWhats(){window.open('https://wa.me/?text='+encodeURIComponent(window._diagText||''),'_blank')}
 
-const APP_VERSION='1.35.0';
+const APP_VERSION='1.36.0';
 const TUTORIAL_VERSION='8';
 const TUT_DONE_KEY='pdvmix_tutorial_done_v'+TUTORIAL_VERSION;
 const TUT_STEP_KEY='pdvmix_tutorial_step_v'+TUTORIAL_VERSION;
@@ -4856,7 +4911,7 @@ async function doCancelSale(id,redo){const s=saleById(id);if(!s)return;if(DB.rec
  const ok=await txn(()=>{const r=undoCashMoves(saleCashMoves(s),'Venda #'+s.number+' desfeita',inPl);noOpen=r.noOpen;flushRecalc();DB.receivables=DB.receivables.filter(x=>x.saleId!==id);
   if(restock)DB.stockMoves.filter(m=>m.ref===id&&m.type==='sale').forEach(m=>{const p=DB.products.find(x=>x.id===m.productId);if(p){const q=Math.abs(Number(m.qty));p.stock=Number(p.stock||0)+q;DB.stockMoves.push({id:uid(),productId:p.id,type:'in',qty:q,date:new Date().toISOString(),ref:id,note:'Venda #'+s.number+' desfeita'})}});
   const lc=s.customerId?DB.customers.find(x=>x.id===s.customerId):null;if(lc&&Array.isArray(lc.loyaltyHistory)){const i=lc.loyaltyHistory.findIndex(h=>h.saleId===id);if(i>=0){lc.loyaltyHistory.splice(i,1);lc.loyaltyStamps=Math.max(0,Number(lc.loyaltyStamps||0)-1)}}
-  if(window._lastSale&&window._lastSale.id===id)window._lastSale=null;DB.sales=DB.sales.filter(x=>x.id!==id);DB.canceledSales=DB.canceledSales||[];DB.canceledSales.unshift({...s,canceledAt:new Date().toISOString(),cancelReason:reason,restocked:restock,canceledBy:(getAuth()&&getAuth().email)||''})});
+  if(window._lastSale&&window._lastSale.id===id)window._lastSale=null;DB.sales=DB.sales.filter(x=>x.id!==id);DB.canceledSales=DB.canceledSales||[];DB.canceledSales.unshift({...s,canceledAt:new Date().toISOString(),cancelReason:reason,restocked:restock,canceledBy:curOp()})});
  if(!ok)return;closeSheet();if(noOpen)noOpenNote();
  if(redo){reloadSaleToCart(s);toast('Venda desfeita. Os itens voltaram ao carrinho — ajuste e finalize de novo.')}else{toast('Venda #'+s.number+' desfeita.');refreshAfter()}}
 function reloadSaleToCart(s){cart=s.items.map(x=>({...x}));selectedCustomer=s.customerId||'';cashReceived='';splitMode=false;splitLines=[];goTab('pdv')}
@@ -4880,7 +4935,7 @@ async function saveSalePayEdit(){const sp=_spe,s=sp&&saleById(sp.id);if(!s)retur
  const oldMoves=saleCashMoves(s),se0=saleClosedSession(s),inPlace=!!se0&&sp.inPlace!==false;let noOpen=false;
  const ok=await txn(()=>{if(oldMoves.length&&inPlace){const d0=oldMoves[0].date;undoCashMoves(oldMoves,'',true);pays.forEach(pm=>DB.cashMoves.push({id:uid(),sessionId:se0.id,type:'sale',amount:pm.amount,payment:pm.method,date:d0,desc:`Venda #${s.number}`,paymentDetail:pm.method==='dinheiro'?{received:pm.received,change:pm.change}:null}));touchSes(se0.id)}else if(oldMoves.length){const se=DB.cashSessions.find(x=>x.id===oldMoves[0].sessionId),same=se&&se.status==='open',r=undoCashMoves(oldMoves,'Venda #'+s.number+' (pagamento corrigido)');noOpen=r.noOpen;const target=same?se.id:(cashOpen()&&cashOpen().id);if(target&&!noOpen)pays.forEach(pm=>DB.cashMoves.push({id:uid(),sessionId:target,type:'sale',amount:pm.amount,payment:pm.method,date:same?s.date:new Date().toISOString(),desc:`Venda #${s.number}${same?'':' (corrigida)'}`,paymentDetail:pm.method==='dinheiro'?{received:pm.received,change:pm.change}:null}))}
   DB.receivables=DB.receivables.filter(r=>!(r.saleId===s.id&&r.status==='open'));const fp=pays.find(p=>p.method==='fiado');if(fp){DB.receivables.push({id:uid(),saleId:s.id,customerId:sp.cust,amount:fp.amount,due:sp.due,status:'open',createdAt:today()});s.customerId=sp.cust}
-  s.payments=pays;s.payment=pays.length>1?'misto':pays[0].method;s.paymentDetail=(pays.length===1&&pays[0].method==='dinheiro')?{received:pays[0].received,change:pays[0].change}:null;(s.editLog=s.editLog||[]).push({at:new Date().toISOString(),what:before+' → '+salePaymentLabel(s)});flushRecalc()});
+  s.payments=pays;s.payment=pays.length>1?'misto':pays[0].method;s.paymentDetail=(pays.length===1&&pays[0].method==='dinheiro')?{received:pays[0].received,change:pays[0].change}:null;(s.editLog=s.editLog||[]).push({at:new Date().toISOString(),by:curOp(),what:before+' → '+salePaymentLabel(s)});flushRecalc()});
  if(!ok)return;_spe=null;if(noOpen)noOpenNote();toast('Pagamento da venda #'+s.number+' corrigido.');refreshAfter()}
 /* ---- compras e despesas ---- */
 function getPE(kind,id){return (kind==='purchase'?DB.purchases:DB.expenses).find(x=>x.id===id)}
@@ -4956,7 +5011,7 @@ function openClosingsList(){const all=closedSessions(),months=[...new Set(all.ma
  showSheet('Fechamentos de caixa',`<div class="field"><label>Mês</label><select class="input" onchange="setClMonth(this.value)"><option value="">Todos os meses</option>${months.map(x=>`<option value="${x}" ${x===m?'selected':''}>${x.slice(5)}/${x.slice(0,4)}</option>`).join('')}</select></div><div class="mgr-hero"><small>${L.length} fechamento(s)</small><b>${money(tot)}</b><span>vendas no período • diferença no dinheiro: <span style="color:${Math.abs(dif)<0.005?COL.pos:dif>0?COL.warn:COL.neg}">${diffText(dif)}</span></span></div><div class="list">${L.map(closingRowHTML).join('')||'<div class="empty"><b>Nenhum fechamento</b></div>'}</div>`,`<button class="btn gray block" onclick="closeSheet()">Fechar</button>`)}
 /* detalhe de um fechamento */
 function openClosingDetail(id){const se=DB.cashSessions.find(x=>x.id===id);if(!se)return;window._ctx={ret:'detail',id};const c=closingData(se),dc=d=>Math.abs(d)<0.005?COL.pos:d>0?COL.warn:COL.neg,cls=Math.abs(c.cashDiff)<0.005?'ok':c.cashDiff>0?'plus':'minus',row=(l,v,col)=>`<div class="cc-row"><span><i class="cdot" style="background:${col}"></i>${l}</span><b style="color:${col}">${money(v)}</b></div>`;
- showSheet('Fechamento de '+dateBR(ymd(se.openedAt)),`<div class="cr-hero ${cls}"><small>DINHEIRO NA GAVETA</small><b>${money(c.cashCounted)}</b><span>${diffText(c.cashDiff)} • esperado ${money(c.cashExpected)}</span></div><div class="cc-card">${row('Abertura',c.opening,COL.brand)}${Object.entries(c.by).map(([k,v])=>row(paymentLabel(k),v,payColor(k))).join('')}${c.ins?row('Entradas',c.ins,COL.pos):''}${c.outs?row('Saídas',-c.outs,COL.neg):''}</div>${c.cardCounted!=null?`<div class="cc-info ${diffCls(c.cardDiff)}">Cartões: ${money(c.cardCounted)} de ${money(c.cardExpected)} — ${diffText(c.cardDiff)}</div>`:''}${c.pixCounted!=null?`<div class="cc-info ${diffCls(c.pixDiff)}">Pix: ${money(c.pixCounted)} de ${money(c.pixExpected)} — ${diffText(c.pixDiff)}</div>`:''}${c.note?`<div class="cc-info">Obs.: ${esc(c.note)}</div>`:''}${se.recalcAt?`<div class="hint-line">Corrigido em ${new Date(se.recalcAt).toLocaleString('pt-BR')}.</div>`:''}<div class="mgr-actions"><button type="button" class="mgr-btn" onclick="openClosingMoves('${id}')">${ic('edit',22)}<span><b>Ver e corrigir lançamentos</b><small>Vendas e movimentos deste caixa — troque a forma de pagamento, desfaça ou inclua</small></span></button><button type="button" class="mgr-btn" onclick="editClosingCount('${id}')">${ic('money',22)}<span><b>Corrigir contagem e abertura</b><small>Dinheiro contado, cartões, Pix, valor de abertura e observação</small></span></button><button type="button" class="mgr-btn" onclick="exportScreen('closing:${id}')">${ic('download',22)}<span><b>PDF / Salvar / WhatsApp</b><small>Relatório deste fechamento</small></span></button></div>`,`${reopenCashBtn(id)}<button class="btn gray" onclick="closeSheet();openClosingsList()">Todos os fechamentos</button>`)}
+ showSheet('Fechamento de '+dateBR(ymd(se.openedAt)),`<div class="cr-hero ${cls}"><small>DINHEIRO NA GAVETA</small><b>${money(c.cashCounted)}</b><span>${diffText(c.cashDiff)} • esperado ${money(c.cashExpected)}</span></div><div class="cc-card">${row('Abertura',c.opening,COL.brand)}${Object.entries(c.by).map(([k,v])=>row(paymentLabel(k),v,payColor(k))).join('')}${c.ins?row('Entradas',c.ins,COL.pos):''}${c.outs?row('Saídas',-c.outs,COL.neg):''}</div>${c.cardCounted!=null?`<div class="cc-info ${diffCls(c.cardDiff)}">Cartões: ${money(c.cardCounted)} de ${money(c.cardExpected)} — ${diffText(c.cardDiff)}</div>`:''}${c.pixCounted!=null?`<div class="cc-info ${diffCls(c.pixDiff)}">Pix: ${money(c.pixCounted)} de ${money(c.pixExpected)} — ${diffText(c.pixDiff)}</div>`:''}${c.note?`<div class="cc-info">Obs.: ${esc(c.note)}</div>`:''}${se.recalcAt?`<div class="hint-line">Corrigido em ${new Date(se.recalcAt).toLocaleString('pt-BR')}.</div>`:''}<div class="mgr-actions">${(Math.abs(c.cashDiff)>=0.005&&!se.diffAck)?`<button type="button" class="mgr-btn" onclick="ackClosing('${id}')">${ic('check',22)}<span><b>Marcar como conferido</b><small>Já conferi essa diferença — tira o aviso do sino</small></span></button>`:''}<button type="button" class="mgr-btn" onclick="openClosingMoves('${id}')">${ic('edit',22)}<span><b>Ver e corrigir lançamentos</b><small>Vendas e movimentos deste caixa — troque a forma de pagamento, desfaça ou inclua</small></span></button><button type="button" class="mgr-btn" onclick="editClosingCount('${id}')">${ic('money',22)}<span><b>Corrigir contagem e abertura</b><small>Dinheiro contado, cartões, Pix, valor de abertura e observação</small></span></button><button type="button" class="mgr-btn" onclick="exportScreen('closing:${id}')">${ic('download',22)}<span><b>PDF / Salvar / WhatsApp</b><small>Relatório deste fechamento</small></span></button></div>`,`${reopenCashBtn(id)}<button class="btn gray" onclick="closeSheet();openClosingsList()">Todos os fechamentos</button>`)}
 /* lançamentos do fechamento */
 function groupSessionMoves(se){const mv=DB.cashMoves.filter(m=>m.sessionId===se.id),G=[],idx={};mv.forEach(m=>{const mt=(m.desc||'').match(/^Venda #(\d+)/);if(m.type==='sale'&&mt){const k=mt[1];if(!idx[k]){idx[k]={kind:'sale',num:k,moves:[],date:m.date};G.push(idx[k])}idx[k].moves.push(m)}else G.push({kind:'move',m,date:m.date})});return G}
 function openClosingMoves(id){const se=DB.cashSessions.find(x=>x.id===id);if(!se)return;window._ctx={ret:'moves',id};const G=groupSessionMoves(se).sort((a,b)=>String(a.date).localeCompare(String(b.date)));
@@ -4986,15 +5041,15 @@ function pdSet(k,v){window['_pd'+k]=v;renderPedidosDia()}
 function renderPedidosDia(){const d=window._pdDay||today(),f=window._pdFilter,all=DB.sales.filter(s=>ymd(s.date)===d),canc=(DB.canceledSales||[]).filter(s=>ymd(s.date)===d),prev=DB.sales.filter(s=>ymd(s.date)===addDays(d,-1));
  const tot=salesTotal(all),itens=all.reduce((a,s)=>a+(s.items||[]).reduce((b,i)=>b+Number(i.qty||0),0),0),mix=payMix(all);
  const has=(s,k)=>k==='cartao'?salePayments(s).some(p=>p.method==='credito'||p.method==='debito'):salePayments(s).some(p=>p.method===k);
- const list=(f==='desfeitos'?canc:f==='todos'?all:all.filter(s=>has(s,f))).slice().sort((a,b)=>String(b.date).localeCompare(String(a.date)));
+ const list=(f==='desfeitos'?canc:f==='todos'?all:f==='andamento'?all.filter(s=>s.status&&s.status!=='entregue'):all.filter(s=>has(s,f))).slice().sort((a,b)=>String(b.date).localeCompare(String(a.date)));
  const chip=(k,l,n)=>`<button type="button" class="${f===k?'on':''}" onclick="pdSet('Filter','${k}')">${l}<small>${n}</small></button>`;
  const cnt=k=>all.filter(s=>has(s,k)).length;
- const row=s=>{const pays=salePayments(s),it=(s.items||[]).map(i=>(i.qty>1?i.qty+'× ':'')+(i.name||'')).join(', '),isC=f==='desfeitos';return `<div class="row tap-row ord-row ${isC?'ord-canc':''}" role="button" tabindex="0" onclick="${isC?`openCanceledInfo('${s.id}')`:`openSaleManager('${s.id}')`}"><div class="ord-time"><b>${hhmm(s.date)}</b><small>#${s.number}</small></div><div class="grow"><b class="ord-items">${esc(it)||'Pedido'}</b><p>${s.customerId?esc(customerName(s.customerId))+' • ':''}${pays.map(p=>`<span style="color:${payColor(p.method)};font-weight:850">${paymentLabel(p.method)}${pays.length>1?' '+money(p.amount):''}</span>`).join(' + ')}</p></div><div class="right"><strong>${money(s.total)}</strong><span class="row-edit">${isC?'Ver ›':'Corrigir ›'}</span></div></div>`};
+ const row=s=>{const pays=salePayments(s),it=(s.items||[]).map(i=>(i.qty>1?i.qty+'× ':'')+(i.name||'')).join(', '),isC=f==='desfeitos';return `<div class="row tap-row ord-row ${isC?'ord-canc':''}" role="button" tabindex="0" onclick="${isC?`openCanceledInfo('${s.id}')`:`openSaleManager('${s.id}')`}"><div class="ord-time"><b>${hhmm(s.date)}</b><small>#${s.number}</small></div><div class="grow"><b class="ord-items">${esc(it)||'Pedido'}</b><p>${s.by?esc(s.by)+' • ':''}${s.customerId?esc(customerName(s.customerId))+' • ':''}${pays.map(p=>`<span style="color:${payColor(p.method)};font-weight:850">${paymentLabel(p.method)}${pays.length>1?' '+money(p.amount):''}</span>`).join(' + ')}</p></div><div class="right"><strong>${money(s.total)}</strong>${isC?'':stBadge(s)}<span class="row-edit">${isC?'Ver ›':'Corrigir ›'}</span></div></div>`};
  $('screen-pedidosdia').innerHTML=`<div class="subhead"><div><h1>Pedidos</h1><p>Todos os pedidos do dia, com correção rápida.</p></div><button class="btn gray sm" onclick="exportScreen('pedidos')">${ic('download',16)} Exportar</button></div>
  <div class="daynav"><button type="button" onclick="pdSet('Day','${addDays(d,-1)}')" aria-label="Dia anterior">‹</button><button type="button" class="daynav-mid" onclick="document.getElementById('pdPick').showPicker?document.getElementById('pdPick').showPicker():document.getElementById('pdPick').click()">${ic('calendar',18)} <b>${dayLabel(d)}</b></button><input type="date" id="pdPick" value="${d}" max="${today()}" onchange="if(this.value)pdSet('Day',this.value)"><button type="button" onclick="pdSet('Day','${addDays(d,1)}')" ${d>=today()?'disabled':''} aria-label="Próximo dia">›</button></div>
  <div class="mgr-hero ord-hero"><small>Vendas do dia</small><b>${money(tot)}</b><span>${all.length} pedido(s) • ticket médio ${money(all.length?tot/all.length:0)} • ${itens} item(ns)</span>${deltaHTML(tot,salesTotal(prev),'vs. dia anterior')}</div>
  <div class="card mix-card"><div class="mix-title">Como foi pago</div>${mixBar(mix)}</div>
- <div class="ord-chips">${chip('todos','Todos',all.length)}${chip('pix','Pix',cnt('pix'))}${chip('dinheiro','Dinheiro',cnt('dinheiro'))}${chip('cartao','Cartão',cnt('cartao'))}${chip('fiado','Fiado',cnt('fiado'))}${chip('desfeitos','Desfeitos',canc.length)}</div>
+ <div class="ord-chips">${chip('todos','Todos',all.length)}${chip('pix','Pix',cnt('pix'))}${chip('dinheiro','Dinheiro',cnt('dinheiro'))}${chip('cartao','Cartão',cnt('cartao'))}${chip('fiado','Fiado',cnt('fiado'))}${chip('desfeitos','Desfeitos',canc.length)}${CFG().trackOrderStatus?chip('andamento','Em andamento',all.filter(x=>x.status&&x.status!=='entregue').length):''}</div>
  <div class="list">${list.map(row).join('')||`<div class="empty"><b>${f==='desfeitos'?'Nenhum pedido desfeito':'Nenhum pedido aqui'}</b><span>${f==='todos'?'As vendas do dia aparecem aqui.':'Mude o filtro ou o dia.'}</span></div>`}</div>`}
 function openCanceledInfo(id){const s=(DB.canceledSales||[]).find(x=>x.id===id);if(!s)return;showSheet('Pedido #'+s.number+' desfeito',`<div class="hint-line">Este pedido foi desfeito e não conta nas vendas. Você pode lançá-lo de novo em Financeiro › Vendas.</div>`,`<button class="btn gray block" onclick="closeSheet()">Fechar</button>`)}
 function pedidosModel(){const d=window._pdDay||today(),all=DB.sales.filter(s=>ymd(s.date)===d).sort((a,b)=>String(a.date).localeCompare(String(b.date))),mix=payMix(all);return{title:'Pedidos do dia',file:'Pedidos_'+d,sub:dayLabel(d),blocks:[{kv:[['Vendas',mn(salesTotal(all)),COL.brand,true],['Pedidos',String(all.length),COL.mute]].concat(Object.entries(mix).map(([k,v])=>[paymentLabel(k),mn(v),payColor(k)]))},{h:'Pedidos',table:{cols:[{h:'Hora',w:.9},{h:'Nº',w:.8},{h:'Itens',w:3},{h:'Pagamento',w:1.8},{h:'Total',w:1.4,a:'r'}],rows:all.map(s=>[hhmm(s.date),String(s.number),(s.items||[]).map(i=>(i.qty>1?i.qty+'x ':'')+i.name).join(', '),{t:salePaymentLabel(s),c:payColor(salePayments(s)[0].method),b:true},{t:mn(s.total),c:COL.brand,b:true}])}}]}}
@@ -5018,6 +5073,160 @@ function renderFechamentos(){const tab=window._fcTab,el=$('screen-fechamentos'),
  <div class="list">${dias.map(k=>{const sl=D.days[k],se=D.cl.find(x=>ymd(x.openedAt)===k),df=se?closingData(se).cashDiff:null,cls=df==null?'':Math.abs(df)<0.005?'green':df>0?'orange':'red';return `<button type="button" class="row qm-row" onclick="${se?`openClosingDetail('${se.id}')`:`window._pdDay='${k}';window._pdFilter='todos';goTab('pedidosdia')`}"><div class="r-icon ${cls}">${ic(se?'receipt':'cart',19)}</div><div class="grow"><b>${dayLabel(k)}</b><p>${sl.length} pedido(s) • ${se?'caixa fechado':k===today()?'em andamento':'sem fechamento'}</p></div><div class="right"><strong>${money(salesTotal(sl))}</strong>${df!=null?`<span class="badge" style="${cls==='red'?'background:#FFE0E4;color:#B3261E':cls==='orange'?'background:#FFF1D6;color:#8A5200':''}">${diffText(df)}</span>`:''}</div></button>`}).join('')||'<div class="empty"><b>Sem movimento neste mês</b></div>'}</div>`}
 function monthModel(){const m=window._fcMonth||today().slice(0,7),D=monthData(m),dias=Object.keys(D.days).sort();return{title:'Fechamento mensal',file:'Fechamento_mensal_'+m,sub:monthLabel(m),blocks:[{kv:[['Vendas do mês',mn(D.total),COL.brand,true],['Pedidos',String(D.sales.length),COL.mute]].concat(Object.entries(D.mix).map(([k,v])=>[paymentLabel(k),mn(v),payColor(k)])).concat([['Diferença no caixa',diffText(D.diff),Math.abs(D.diff)<0.005?COL.pos:D.diff>0?COL.warn:COL.neg]])},{h:'Dia a dia',table:{cols:[{h:'Dia',w:1.4},{h:'Pedidos',w:1,a:'r'},{h:'Vendas',w:1.5,a:'r'},{h:'Caixa',w:1.6}],rows:dias.map(k=>{const se=D.cl.find(x=>ymd(x.openedAt)===k),df=se?closingData(se).cashDiff:null;return[dateBR(k).slice(0,5),String(D.days[k].length),{t:mn(salesTotal(D.days[k])),c:COL.brand,b:true},df==null?'—':{t:diffText(df),c:Math.abs(df)<0.005?COL.pos:df>0?COL.warn:COL.neg,b:true}]})}}]}}
 (function(){const ex=exportScreen;exportScreen=function(kind){if(kind==='pedidos'){const m=pedidosModel();return openExport(m,m.file)}if(kind==='month'){const m=monthModel();return openExport(m,m.file)}return ex(kind)}})();
+/* ===== PDVMix v1.36.0 — ajuda em cada tela, manual completo, operador, andamento, cupom, alertas ===== */
+const CFG=()=>DB.settings||(DB.settings={});
+function curOp(){try{return CFG().operator||CFG().userName||'Administrador'}catch(e){return ''}}
+function operators(){const s=CFG();if(!Array.isArray(s.operators)||!s.operators.length)s.operators=[s.userName||'Administrador'];return s.operators}
+/* ---------- MANUAL ---------- */
+const MANUAL=[
+{id:'rotina',tab:'inicio',e:'🧭',t:'Rotina do dia (comece por aqui)',intro:'O caminho simples para usar o PDVMix todos os dias.',items:[
+['1. Abrir o caixa','Toque em Caixa › Abrir caixa e informe o dinheiro que já está na gaveta (o troco inicial). Sem caixa aberto o app avisa, e as vendas não entram na conferência.'],
+['2. Vender','Toque em Nova venda, escolha os produtos, forme o pedido, escolha a forma de pagamento e finalize.'],
+['3. Acompanhar','Em Pedidos você vê tudo que foi vendido no dia, corrige pagamento errado ou desfaz um pedido.'],
+['4. Fechar o caixa','No fim do dia: Caixa › Fechar caixa. Conte o dinheiro da gaveta, informe, e o app diz se bateu, sobrou ou faltou.'],
+['5. Conferir depois','Em Fechamentos você revê qualquer dia (Diário) ou o mês inteiro (Mensal) e pode corrigir lançamentos antigos.'],
+['Dica','Se algo foi lançado errado, nunca precisa apagar: toque no item e escolha Corrigir ou Desfazer.']]},
+{id:'inicio',tab:'inicio',e:'🏠',t:'Início',intro:'Painel do dia com atalhos para tudo.',items:[
+['Faixa roxa','Mostra quanto foi vendido hoje, quantos pedidos e o quanto falta para a meta diária (definida em Ajustes › Dados da loja).'],
+['Botões agrupados','Vendas (Nova venda, Pedidos, Clientes), Dinheiro (Caixa, Fechamentos, Financeiro) e Produtos e cadastros (Estoque, Cardápio, Cadastros). O número vermelho no Pedidos indica pedidos em andamento.'],
+['Operador','O chip "Operando como" mostra quem está usando o app agora. Toque para trocar. Cada venda e correção guarda o nome de quem fez.'],
+['Meta e lucro','Mostra o lucro estimado de hoje, o quanto da meta do mês já foi vendido, o que há a receber de clientes (fiado) e a pagar (contas).'],
+['Resumo rápido e gráfico','Vendas, ticket médio (média por pedido), itens com estoque crítico e o gráfico dos últimos 7 dias.'],
+['Sino','No topo. Ponto vermelho = há avisos: estoque baixo, contas vencidas, fiado atrasado ou fechamento com diferença não conferida.']]},
+{id:'pdv',tab:'pdv',e:'🛒',t:'Nova venda',intro:'Onde os pedidos são lançados.',items:[
+['Escolher produtos','Toque no produto para adicionar 1 unidade; toque de novo para somar. Use a busca ou as categorias (Todos, Açaí, Sorvetes…) para achar mais rápido.'],
+['Self-service / Balança','Para pratos por peso: digite o valor final mostrado na balança. O botão Modalidades define os tipos (ex.: self-service, quilo).'],
+['Carrinho (Pedido)','Mostra itens, quantidades e total. Use + e − para ajustar, e a lixeira para tirar. Limpar esvazia tudo.'],
+['Cliente','Vincule um cliente quando for fiado ou para somar carimbos de fidelidade.'],
+['Forma de pagamento','Pix, Dinheiro, Crédito, Débito ou Fiado. Em dinheiro, informe quanto o cliente deu e o app calcula o troco.'],
+['Dividir pagamento','Ative "Dividir pagamento" para pagar parte em Pix e parte em dinheiro (ou qualquer combinação). O app só finaliza quando a soma bate com o total.'],
+['Finalizar','Depois de finalizar aparece a tela de venda concluída: você pode imprimir o cupom, gerar PDF/WhatsApp, enviar texto ao cliente ou corrigir/desfazer.'],
+['Avisos de estoque','Ao adicionar um item que vai zerar ou ficar abaixo do mínimo, o app avisa na hora.']]},
+{id:'pedidosdia',tab:'pedidosdia',e:'🧾',t:'Pedidos',intro:'Todos os pedidos de um dia.',items:[
+['Trocar o dia','Setas ‹ › ou toque na data para escolher no calendário. Abre em Hoje.'],
+['Resumo','Total vendido, número de pedidos, ticket médio, itens vendidos e comparação com o dia anterior. A barra colorida mostra como foi pago.'],
+['Filtros','Todos, Pix, Dinheiro, Cartão, Fiado, Desfeitos (pedidos cancelados) e, se ativado, Em andamento.'],
+['Corrigir ›','Toque no pedido: corrigir pagamento (inclusive dividindo), refazer a venda ou desfazer. Se o caixa do dia já foi fechado, você escolhe corrigir dentro daquele fechamento.'],
+['Andamento do pedido','Em Ajustes você pode ligar o controle: o pedido nasce "Em preparo", vira "Pronto" e depois "Entregue" tocando no selo colorido.'],
+['Exportar','Gera PDF do dia, salva ou envia pelo WhatsApp.']]},
+{id:'caixa',tab:'caixa',e:'💵',t:'Caixa',intro:'O caixa aberto do dia.',items:[
+['Abrir caixa','Informe o troco inicial. Só pode haver um caixa aberto por vez.'],
+['Dinheiro esperado','É o que deve estar na gaveta: abertura + vendas em dinheiro + entradas − saídas. Pix e cartão não entram na gaveta.'],
+['Entrada e Saída','Entrada: dinheiro que entrou sem ser venda (ex.: reforço de troco). Saída: retirada ou despesa paga do caixa (ex.: gelo, sangria).'],
+['Movimentações','Lista de tudo que aconteceu no caixa. Toque em "Corrigir ›" para editar valor/descrição ou apagar um lançamento manual.'],
+['Fechar caixa','Informe o dinheiro contado (e cartões/Pix se quiser conferir). O app mostra Batendo, Sobra ou Falta. Depois do fechamento o relatório pode ser exportado.']]},
+{id:'fechamentos',tab:'fechamentos',e:'📅',t:'Fechamentos',intro:'Conferência de caixa dia a dia e do mês.',items:[
+['Diário','Mostra o caixa de hoje e a lista de fechamentos anteriores. Toque num fechamento para abrir os detalhes.'],
+['Ver e corrigir lançamentos','Dentro de um fechamento antigo você troca a forma de pagamento de uma venda, desfaz uma venda ou inclui uma entrada/saída esquecida. O fechamento é recalculado sozinho.'],
+['Corrigir contagem e abertura','Ajuste o dinheiro contado, cartões, Pix, valor de abertura e observação de um dia já fechado.'],
+['Marcar como conferido','Quando um fechamento teve falta ou sobra, o sino avisa. Depois de revisar, marque como conferido para o aviso sair.'],
+['Mensal','Escolha o mês: total vendido, comparação com o mês anterior, melhor dia, diferença total do caixa, como foi pago e a lista dia a dia.'],
+['Reabrir caixa','Somente o último fechamento pode ser reaberto, se você precisar continuar lançando naquele dia.']]},
+{id:'financeiro',tab:'financeiro',e:'📈',t:'Financeiro',intro:'Resultado, lucro e contas.',items:[
+['Período','Diário, Semanal, Mensal ou Anual no topo. Tudo abaixo muda conforme o período.'],
+['Visão geral','Resultado estimado = vendas − custo dos produtos − taxas − despesas. Mostra comparação com o período anterior.'],
+['Vendas','Todas as vendas do período. Toque numa venda para corrigir ou desfazer. Há também as vendas desfeitas, que podem ser lançadas de novo.'],
+['Lucro','Lucro e margem por produto: ajuda a ver o que mais dá resultado. Produto sem custo cadastrado aparece como "sem custo".'],
+['A pagar','Contas e compras a vencer. Toque para confirmar o pagamento; contas vencidas avisam no sino.'],
+['Compras','Registro de compras de fornecedores (entram no estoque quando marcadas).'],
+['A receber','Fiado dos clientes: registre o recebimento quando o cliente pagar. Dá para desfazer um recebimento lançado errado.'],
+['Caixa','Resumo do caixa e fechamentos dentro do financeiro.'],
+['Exportar / CSV','PDF bonito, arquivo salvo ou WhatsApp. CSV abre em planilhas (Excel).']]},
+{id:'estoque',tab:'estoque',e:'📦',t:'Estoque',intro:'Controle de quantidades.',items:[
+['Cartões do topo','Itens cadastrados, estoque crítico (no mínimo ou abaixo) e valor total em estoque pelo custo.'],
+['Filtros','Todos, Estoque baixo, Sem estoque e Combos.'],
+['Gerenciar','Edita cadastro, foto, preço, custo, mínimo, código de barras e vê o histórico de movimentações.'],
+['Movimentar','Entrada (chegou mercadoria), saída (perda, uso) ou ajuste de contagem. Uma movimentação lançada errada pode ser desfeita no histórico.'],
+['+ Produto','Cadastra novo produto: nome, categoria, unidade, preço, custo, estoque inicial e mínimo.']]},
+{id:'cardapio',tab:'cardapio',e:'🍨',t:'Cardápio',intro:'O que você vende.',items:[
+['Produtos','Nome, foto, preço, custo, categoria. O custo é o que faz o lucro aparecer certo.'],
+['Combos','Junte produtos com preço promocional. O app mostra a economia e protege a margem mínima definida em Ajustes.'],
+['Ativo / arquivado','Produto com histórico de vendas é arquivado em vez de apagado, para não bagunçar relatórios antigos.']]},
+{id:'clientes',tab:'clientes',e:'👥',t:'Clientes e fornecedores',intro:'Quem compra e de quem você compra.',items:[
+['Clientes','Nome, telefone, endereço. Necessário para vender fiado e para fidelidade. Só dá para apagar cliente sem histórico.'],
+['Fidelidade','Carimbos automáticos por venda; ao completar o cartão o app avisa o prêmio (configure em Ajustes).'],
+['Fornecedores','Empresas de onde você compra. Servem para organizar compras e reposição.'],
+['Cadastros','Central que reúne Clientes, Fornecedores e Cardápio com a contagem de cada um.']]},
+{id:'ajustes',tab:'ajustes',e:'⚙️',t:'Ajustes',intro:'Configurações do app.',items:[
+['Tamanho da tela e das letras','Compacto, Médio ou Grande. Cada aparelho pode ter o seu.'],
+['Dados da loja','Nome, CNPJ, telefone, endereço e meta diária de vendas (usada no Início).'],
+['Operadores','Cadastre quem usa o app (ex.: você e a Júlia). O nome fica gravado em cada venda e correção.'],
+['Andamento do pedido','Liga o controle Em preparo › Pronto › Entregue na tela Pedidos.'],
+['Taxas e margens','Taxas de crédito, débito e Pix entram no resultado do Financeiro.'],
+['Backup e proteção','Faça backup com frequência (arquivo ou WhatsApp). O app avisa quando está há muito tempo sem backup e guarda pontos de restauração.'],
+['Self-service e fidelidade','Modalidades da balança e regras do cartão fidelidade.']]},
+{id:'corrigir',tab:'pedidosdia',e:'↩️',t:'Corrigir e desfazer',intro:'Errou? Dá para arrumar.',items:[
+['Onde aparece','Toque em qualquer item marcado com "Corrigir ›" ou "Editar ›": vendas, pagamentos, compras, despesas, fiado, movimentos de caixa e de estoque.'],
+['Corrigir pagamento','Muda a forma de pagamento (inclusive dividida). O caixa e o financeiro se ajustam sozinhos.'],
+['Refazer venda','Cancela e carrega os itens no carrinho para lançar de novo do jeito certo.'],
+['Desfazer venda','Cancela, devolve itens ao estoque (se quiser) e tira do caixa. A venda fica em "Vendas desfeitas" para consulta.'],
+['Dentro do fechamento','Em dia com caixa fechado, marque "Corrigir dentro do fechamento" para o caixa de hoje não ser afetado.']]},
+{id:'exportar',tab:'financeiro',e:'📤',t:'PDF, WhatsApp e cupom',intro:'Compartilhar e imprimir.',items:[
+['Exportar','Em várias telas: Gerar PDF (visualiza), Salvar (guarda no aparelho) ou WhatsApp (envia o arquivo ou texto pronto).'],
+['Cupom','Na venda concluída ou ao abrir um pedido: Imprimir cupom abre a impressão do aparelho já no formato de bobina 80 mm.'],
+['Texto ao cliente','Mensagem simples com itens e total para mandar pelo WhatsApp.']]}
+];
+function manualHTML(open,q){q=(q||'').toLowerCase();return MANUAL.map(m=>{const body=m.items.map(([a,b])=>`<div class="mn-item"><b>${a}</b><p>${b}</p></div>`).join('');const txt=(m.t+' '+m.intro+' '+m.items.map(x=>x.join(' ')).join(' ')).toLowerCase();if(q&&!txt.includes(q))return '';return `<details class="mn-sec" id="mn-${m.id}" ${(open===m.id||q)?'open':''}><summary><span class="mn-e">${m.e}</span><span><b>${m.t}</b><small>${m.intro}</small></span></summary>${body}<button type="button" class="btn gray sm mn-go" onclick="closeSheet();goTab('${m.tab}')">Abrir esta tela</button></details>`}).join('')||'<div class="empty"><b>Nada encontrado</b><span>Tente outra palavra.</span></div>'}
+function manualFilter(v){const h=document.getElementById('mnList');if(h)h.innerHTML=manualHTML(null,v)}
+function openManual(id){showSheet('Manual do PDVMix',`<div class="hint-line" style="margin:0 2px 10px">Explicação de cada tela e função. Toque numa seção para abrir.</div><div class="search" style="margin-bottom:10px">${ic('search',18)}<input placeholder="Buscar no manual… (ex.: fiado, caixa)" oninput="manualFilter(this.value)"></div><div id="mnList">${manualHTML(id)}</div>`,`<button class="btn gray" onclick="closeSheet()">Fechar</button><button class="btn primary" onclick="closeSheet();openTutorialIndex()">Tutorial guiado</button>`);if(id)setTimeout(()=>{const el=document.getElementById('mn-'+id);if(el)el.scrollIntoView({block:'start'})},120)}
+/* ---------- dicas por tela ---------- */
+const TIPS={inicio:null,pdv:'Toque no produto para adicionar ao pedido. Depois escolha como o cliente vai pagar e finalize.',pedidosdia:'Veja os pedidos do dia. Toque num pedido para corrigir o pagamento ou desfazer.',caixa:'O caixa é a gaveta do dia: abra no começo, lance entradas/saídas e feche no fim para conferir.',fechamentos:'Aqui você revê e corrige o caixa de dias anteriores e vê o resumo do mês.',financeiro:'Escolha o período e a seção. "Resultado" = vendas − custos − taxas − despesas.',estoque:'Mantenha as quantidades certas. O app avisa quando um item chega ao mínimo.',cadastros:'Tudo que você cadastra para vender e comprar fica organizado aqui.',clientes:'Cadastre clientes para vender fiado e dar carimbos de fidelidade.',cardapio:'Produtos, preços e custos. Sem custo cadastrado o lucro não aparece certo.',fornecedores:'Empresas de onde você compra.'};
+function tipDismissed(k){try{return localStorage.getItem('pdvmix_tip_'+k)==='1'}catch(e){return false}}
+function dismissTip(k){try{localStorage.setItem('pdvmix_tip_'+k,'1')}catch(e){}document.querySelectorAll('.tip-line[data-k="'+k+'"]').forEach(x=>x.remove())}
+function decorateHelp(tab){const scr=document.getElementById('screen-'+tab);if(!scr)return;const sub=scr.querySelector('.subhead');if(!sub||sub.querySelector('.help-btn'))return;const mk={cardapio:'cardapio',clientes:'clientes',fornecedores:'clientes',cadastros:'clientes'}[tab]||tab;const secId={inicio:'inicio',pdv:'pdv',pedidosdia:'pedidosdia',caixa:'caixa',fechamentos:'fechamentos',financeiro:'financeiro',estoque:'estoque',cardapio:'cardapio',clientes:'clientes',fornecedores:'clientes',cadastros:'clientes'}[tab]||tab;sub.insertAdjacentHTML('beforeend',`<button type="button" class="help-btn" onclick="openManual('${secId}')" aria-label="Como usar esta tela">?</button>`);const tip=TIPS[tab];if(tip&&!tipDismissed(tab)&&!scr.querySelector('.tip-line'))sub.insertAdjacentHTML('afterend',`<div class="tip-line" data-k="${tab}"><span>💡 ${tip}</span><button type="button" onclick="dismissTip('${tab}')" aria-label="Fechar dica">×</button></div>`)}
+['renderPDV:pdv','renderStock:estoque','renderCash:caixa','renderFinance:financeiro','renderPedidosDia:pedidosdia','renderFechamentos:fechamentos','renderCustomers:clientes','renderMenu:cardapio','renderSuppliers:fornecedores'].forEach(p=>{const [fn,tab]=p.split(':');const o=window[fn];if(typeof o!=='function')return;window[fn]=function(){const r=o.apply(this,arguments);try{decorateHelp(tab)}catch(e){console.error(e)}return r}});
+/* ---------- Cadastros reorganizado ---------- */
+function renderCadastros(){const n=(k)=>(DB[k]||[]).filter(x=>!x.archived).length,row=(tab,ico,t,sub,cnt,cl)=>`<button type="button" class="row qm-row cad-row" onclick="goTab('${tab}')"><div class="r-icon ${cl}">${ic(ico,22)}</div><div class="grow"><b>${t}</b><p>${sub}</p></div><span class="badge">${cnt}</span></button>`;
+ $('screen-cadastros').innerHTML=`<div class="subhead"><div><h1>Cadastros</h1><p>Organize quem compra, de quem você compra e o que vende.</p></div></div>
+ <div class="finance-list-head"><h3>Pessoas</h3><span>vendas e compras</span></div><div class="list">${row('clientes','users','Clientes','Quem compra de você • fiado e fidelidade',n('customers'),'blue')}${row('fornecedores','store','Fornecedores','De quem você compra • contatos e reposição',n('suppliers'),'orange')}</div>
+ <div class="finance-list-head" style="margin-top:14px"><h3>Produtos</h3><span>o que você vende</span></div><div class="list">${row('cardapio','menu','Cardápio','Preços, custos, fotos, categorias e combos',DB.products.filter(p=>!p.archived).length,'green')}${row('estoque','box','Estoque','Quantidades, mínimos e movimentações',DB.products.filter(p=>!p.archived&&p.trackStock).length,'green')}</div>
+ <div class="finance-list-head" style="margin-top:14px"><h3>Ajuda e configurações</h3><span></span></div><div class="list"><button type="button" class="row qm-row cad-row" onclick="openManual()"><div class="r-icon">${ic('search',22)}</div><div class="grow"><b>Manual do app</b><p>Explicação de cada tela e função</p></div><span class="badge">?</span></button><button type="button" class="row qm-row cad-row" onclick="goTab('ajustes')"><div class="r-icon">${ic('gear',22)}</div><div class="grow"><b>Ajustes</b><p>Loja, tamanho da tela, taxas, backup</p></div></button></div>`;decorateHelp('cadastros')}
+/* ---------- Caixa: layout compacto ---------- */
+(function(){const o=window.renderCash;window.renderCash=function(){const r=o.apply(this,arguments);try{const scr=$('screen-caixa'),open=cashOpen(),cards=scr.querySelector('.cards');if(!cards)return r;
+ if(open){const st=cashSessionStats(open),vend=Object.values(st.by).reduce((a,v)=>a+v,0);
+  cards.outerHTML=`<div class="mgr-hero cx-hero"><small>Dinheiro esperado na gaveta</small><b>${money(st.cashExpected)}</b><span>abertura + vendas em dinheiro + entradas − saídas</span></div><div class="cx-grid"><div><small>Abertura</small><b style="color:${COL.brand}">${money(st.opening)}</b></div><div><small>Vendas (todas)</small><b style="color:${COL.brand}">${money(vend)}</b></div><div><small>Entradas</small><b style="color:${COL.pos}">${money(st.ins)}</b></div><div><small>Saídas</small><b style="color:${COL.neg}">${money(st.outs)}</b></div></div><div class="card mix-card"><div class="mix-title">Vendas por forma de pagamento</div>${mixBar(st.by)}</div>`;
+  const btns=scr.querySelector('div[style*="display:flex"]');if(btns)btns.outerHTML=`<div class="cx-actions"><button type="button" onclick="cashMoveModal('in')"><span style="color:${COL.pos}">＋</span><b>Entrada</b><small>troco, reforço</small></button><button type="button" onclick="cashMoveModal('out')"><span style="color:${COL.neg}">－</span><b>Saída</b><small>retirada, despesa</small></button></div>`;
+  const arr=DB.cashMoves.filter(m=>m.sessionId===open.id).slice().reverse();[...scr.querySelectorAll('.list .row')].forEach((el,i)=>{const m=arr[i];if(!m)return;const p=el.querySelector('.grow p');if(p)p.innerHTML=`${hhmm(m.date)} • <span style="color:${payColor(m.payment||'dinheiro')};font-weight:850">${paymentLabel(m.payment||'dinheiro')}</span>`})}
+ else{cards.outerHTML=`<div class="mgr-hero cx-hero"><small>Caixa fechado</small><b>Pronto para abrir</b><span>Abra o caixa com o troco inicial para começar a vender e conferir o dia.</span></div>`}}catch(e){console.error(e)}return r}})();
+/* ---------- Início: extras ---------- */
+function homeExtrasHTML(){const t=today(),sl=daySales(t),rev=salesTotal(sl),cmv=sl.reduce((a,s)=>a+(s.items||[]).reduce((b,i)=>b+Number(i.qty||0)*Number(i.cost||0),0),0),ym=t.slice(0,7),dim=new Date(+ym.slice(0,4),+ym.slice(5,7),0).getDate(),goal=Number(DB.store.goal||0)*dim,mTot=DB.sales.filter(s=>ymd(s.date).slice(0,7)===ym).reduce((a,s)=>a+Number(s.total||0),0),rec=DB.receivables.filter(r=>r.status==='open').reduce((a,r)=>a+Number(r.amount||0),0),pay=DB.purchases.filter(x=>x.status==='pending').reduce((a,x)=>a+Number(x.total||0),0)+DB.expenses.filter(x=>x.status==='pending').reduce((a,x)=>a+Number(x.amount||0),0),pct=goal?Math.min(100,Math.round(mTot/goal*100)):0;
+ return `<div class="sec-head"><h2>Lucro e metas</h2><button onclick="openFinance('overview')">Detalhes</button></div><div class="home-x"><div class="hx pos"><small>Lucro de hoje (estimado)</small><b>${money(rev-cmv)}</b><em>vendas − custo dos itens</em></div><div class="hx"><small>Meta do mês</small><b>${pct}%</b><div class="hx-bar"><i style="width:${pct}%"></i></div><em>${money(mTot)} de ${money(goal)}</em></div><div class="hx warn"><small>A receber (fiado)</small><b>${money(rec)}</b><em>de clientes</em></div><div class="hx neg"><small>A pagar</small><b>${money(pay)}</b><em>contas e compras</em></div></div>`}
+function opChipHTML(){return `<button type="button" class="op-chip" onclick="openOperators()">👤 Operando como <b>${esc(curOp())}</b> <span>▾</span></button>`}
+function andamentoCount(){if(!CFG().trackOrderStatus)return 0;return daySales(today()).filter(s=>s.status&&s.status!=='entregue').length}
+(function(){const o=window.renderDashboard;window.renderDashboard=function(){const r=o.apply(this,arguments);try{const scr=$('screen-inicio'),panel=scr.querySelector('.action-panel');if(panel&&!scr.querySelector('.op-chip'))panel.insertAdjacentHTML('afterbegin',opChipHTML());const heads=[...scr.querySelectorAll('.sec-head')],h7=heads.find(h=>/7 dias/.test(h.textContent));if(h7)h7.insertAdjacentHTML('beforebegin',homeExtrasHTML());const n=andamentoCount();if(n){const b=[...scr.querySelectorAll('.action')].find(x=>/Pedidos/.test(x.textContent));if(b){b.style.position='relative';b.insertAdjacentHTML('beforeend',`<i class="tile-badge">${n}</i>`)}}
+ if(!scr.querySelector('.man-card'))scr.insertAdjacentHTML('beforeend',`<button type="button" class="man-card" onclick="openManual()"><span>📘</span><div><b>Manual do app</b><p>Explicação de cada tela e função, quando você quiser.</p></div><i>›</i></button>`)}catch(e){console.error(e)}return r}})();
+/* ---------- Operadores ---------- */
+function openOperators(){const ops=operators(),cur=curOp();showSheet('Quem está usando o app?',`<div class="hint-line" style="margin:0 2px 10px">O nome escolhido fica gravado em cada venda, correção e desfazer feitos agora.</div><div class="list">${ops.map((n,i)=>`<div class="row"><button type="button" class="r-icon ${n===cur?'green':''}" onclick="setOperator(${i})" style="border:0">${n===cur?ic('check',20):ic('users',20)}</button><div class="grow" onclick="setOperator(${i})"><b>${esc(n)}</b><p>${n===cur?'Usando agora':'Toque para usar'}</p></div>${ops.length>1?`<button class="btn gray sm" onclick="delOperator(${i})">Remover</button>`:''}</div>`).join('')}</div><div class="field" style="margin-top:12px"><label>Adicionar pessoa</label><input class="input" id="opNew" placeholder="Ex.: Júlia"></div>`,`<button class="btn gray" onclick="closeSheet()">Fechar</button><button class="btn green" onclick="addOperator()">Adicionar</button>`)}
+async function setOperator(i){CFG().operator=operators()[i];try{await persistDB()}catch(e){}closeSheet();toast('Operando como '+curOp());if(currentTab==='inicio')renderDashboard()}
+async function addOperator(){const v=($('opNew').value||'').trim();if(!v){toast('Digite o nome.');return}const ops=operators();if(!ops.includes(v))ops.push(v);CFG().operator=v;try{await persistDB()}catch(e){}openOperators();toast('Adicionado.')}
+async function delOperator(i){const ops=operators();const n=ops[i];ops.splice(i,1);if(CFG().operator===n)CFG().operator=ops[0];try{await persistDB()}catch(e){}openOperators()}
+(function(){const o=window.commitSale;window.commitSale=async function(){const n=DB.sales.length,r=await o.apply(this,arguments);try{if(DB.sales.length>n){const s=DB.sales[DB.sales.length-1];s.by=curOp();if(CFG().trackOrderStatus)s.status='preparo';await persistDB()}}catch(e){}return r}})();
+/* ---------- Andamento do pedido ---------- */
+const ST_NEXT={preparo:'pronto',pronto:'entregue'},ST_LBL={preparo:'Em preparo',pronto:'Pronto',entregue:'Entregue'},ST_COL={preparo:'#E08A00',pronto:'#1F6FD6',entregue:'#2E8B2B'};
+function stBadge(s){if(!CFG().trackOrderStatus)return '';const st=s.status||'entregue',nx=ST_NEXT[st];return `<span class="st-badge" style="background:${ST_COL[st]}1A;color:${ST_COL[st]}" ${nx?`onclick="advanceStatus('${s.id}',event)"`:''}>${ST_LBL[st]}${nx?' ›':' ✓'}</span>`}
+async function advanceStatus(id,ev){if(ev)ev.stopPropagation();const s=saleById(id);if(!s)return;const nx=ST_NEXT[s.status||'entregue'];if(!nx)return;s.status=nx;try{await persistDB()}catch(e){}toast('Pedido #'+s.number+': '+ST_LBL[nx]);if(currentTab==='pedidosdia')renderPedidosDia();else goTab(currentTab)}
+async function toggleTrack(v){CFG().trackOrderStatus=!!v;try{await persistDB()}catch(e){}toast(v?'Andamento do pedido ligado.':'Andamento do pedido desligado.')}
+/* ---------- Cupom ---------- */
+function printReceipt(id){const s=saleById(id)||(window._lastSale&&window._lastSale.id===id?window._lastSale:null);if(!s){toast('Venda não encontrada.');return}const pays=salePayments(s),chg=r2(pays.reduce((a,p)=>a+Number(p.change||0),0)),st=DB.store||{},lines=saleLines(s),cust=s.customerId?customerName(s.customerId):'';
+ const html=`<!doctype html><html><head><meta charset="utf-8"><title>Cupom #${s.number}</title><style>@page{size:80mm auto;margin:3mm}body{font:12px/1.35 monospace;width:72mm;margin:0;color:#000}h1{font-size:15px;text-align:center;margin:0 0 2px}.c{text-align:center}.l{display:flex;justify-content:space-between;gap:6px}hr{border:0;border-top:1px dashed #000;margin:6px 0}.b{font-weight:bold;font-size:14px}</style></head><body><h1>${esc(st.name||'PDVMix')}</h1><div class="c">${st.cnpj?'CNPJ '+esc(st.cnpj)+'<br>':''}${st.phone?esc(st.phone)+'<br>':''}${st.address?esc(st.address):''}</div><hr><div>Pedido #${s.number}<br>${new Date(s.date).toLocaleString('pt-BR')}${s.by?'<br>Atendente: '+esc(s.by):''}${cust?'<br>Cliente: '+esc(cust):''}</div><hr>${lines.map(x=>`<div class="l"><span>${x.q?x.q+'x ':''}${esc(x.n)}</span><span>${money(x.t)}</span></div>`).join('')}<hr><div class="l b"><span>TOTAL</span><span>${money(s.total)}</span></div>${pays.map(p=>`<div class="l"><span>${paymentLabel(p.method)}${p.method==='credito'&&Number(p.installments)>1?' '+p.installments+'x':''}</span><span>${money(p.amount)}</span></div>`).join('')}${chg>0?`<div class="l"><span>Troco</span><span>${money(chg)}</span></div>`:''}<hr><div class="c">Obrigado pela preferência!<br>${esc(st.slogan||'')}<br>Documento sem valor fiscal</div></body></html>`;
+ const f=document.createElement('iframe');f.style.cssText='position:fixed;right:0;bottom:0;width:0;height:0;border:0';document.body.appendChild(f);f.contentDocument.open();f.contentDocument.write(html);f.contentDocument.close();setTimeout(()=>{try{f.contentWindow.focus();f.contentWindow.print()}catch(e){toast('Não foi possível abrir a impressão.')}setTimeout(()=>f.remove(),4000)},250)}
+(function(){const o=window.showSaleDone;window.showSaleDone=function(sale){const r=o.apply(this,arguments);try{const b=[...document.querySelectorAll('.modal button')].find(x=>/Corrigir ou desfazer/.test(x.textContent));if(b&&!document.querySelector('.rc-btn'))b.insertAdjacentHTML('beforebegin',`<button type="button" class="btn gray block rc-btn" onclick="printReceipt('${sale.id}')">${ic('receipt',16)} Imprimir cupom</button>`)}catch(e){}return r}})();
+(function(){const o=window.openSaleManager;window.openSaleManager=function(id){const r=o.apply(this,arguments);try{const a=document.querySelector('.modal .mgr-actions'),s=saleById(id);if(a)a.insertAdjacentHTML('afterbegin',`<button type="button" class="mgr-btn" onclick="printReceipt('${id}')">${ic('receipt',22)}<span><b>Imprimir cupom</b><small>Bobina 80 mm pela impressão do aparelho</small></span></button>`);const sm=document.querySelector('.modal .mgr-hero small');if(sm&&s&&s.by)sm.textContent+=' • por '+s.by}catch(e){}return r}})();
+/* ---------- Alerta de diferença no caixa ---------- */
+function cashDiffAlerts(){try{const lim=addDays(today(),-10);return closedSessions().filter(se=>ymd(se.openedAt)>=lim&&!se.diffAck&&Math.abs(closingData(se).cashDiff)>=0.005)}catch(e){return[]}}
+async function ackClosing(id){const se=DB.cashSessions.find(x=>x.id===id);if(!se)return;se.diffAck=true;try{await persistDB()}catch(e){}toast('Fechamento marcado como conferido.');openClosingDetail(id);try{refreshBellDot()}catch(e){}}
+function alertCount(){return lowStockItems().length+overdueRecv().length+cashDiffAlerts().length+(typeof overduePay==='function'?overduePay().length:0)}
+function openPrimaryAlerts(){
+ if(isInvestMode()){goTab('mercado');return}if(isFreightMode()){goTab('historico');return}
+ const low=lowStockItems(),over=overdueRecv(),opay=(typeof overduePay==='function'?overduePay():[]),cd=cashDiffAlerts();
+ if(isMealMode()&&!low.length&&!over.length&&!opay.length){goTab('pedidos');return}
+ const row=(ico,cls,t,s,fn)=>`<button type="button" class="row qm-row" onclick="closeSheet();${fn}"><div class="r-icon alert-${cls}">${ic(ico,20)}</div><div class="grow"><b>${t}</b><p>${s}</p></div></button>`;
+ const any=low.length||over.length||opay.length||cd.length;
+ const body=any?`<div class="list">${cd.map(se=>{const d=closingData(se).cashDiff;return row('receipt',d<0?'red':'orange',`Fechamento de ${dateBR(ymd(se.openedAt))}: ${d<0?'falta':'sobra'} ${money(Math.abs(d))}`,'Toque para conferir e marcar como conferido',`openClosingDetail('${se.id}')`)}).join('')}${low.map(p=>{const z=Number(p.stock)<=0;return row('box',z?'red':'orange',`${esc(p.name)} ${z?'sem estoque':'com estoque baixo'}`,`${p.stock} ${esc(p.unit||'un')} • mínimo ${p.min}`,"goTab('estoque')")}).join('')}${opay.map(x=>row('receipt','red','Conta a pagar vencida',`${esc(x.title)} • ${money(x.amount)} • venceu em ${dateBR(x.due)}`,"openFinance('pagar')")).join('')}${over.map(r=>row('money','red','Recebimento atrasado',`${money(r.amount)} • venceu em ${esc(String(r.due))}`,"openFinance('receber')")).join('')}</div>`:`<div class="empty-ok">${ic('check',28)}<b>Tudo em dia</b><p>Nenhum estoque baixo, atraso ou diferença de caixa pendente.</p></div>`;
+ showSheet('Avisos e pendências',body,'<button class="btn gray" onclick="closeSheet()">Fechar</button>')}
+/* ---------- Ajustes: manual + recursos ---------- */
+(function(){const o=window.renderAdjustments;window.renderAdjustments=function(){const r=o.apply(this,arguments);try{const scr=$('screen-ajustes');if(isMealMode&&isMealMode())return r;const sub=scr.querySelector('.subhead');if(sub&&!scr.querySelector('.man-card'))sub.insertAdjacentHTML('afterend',`<button type="button" class="man-card" onclick="openManual()"><span>📘</span><div><b>Manual do app</b><p>Explicação detalhada de todas as telas e funções.</p></div><i>›</i></button><button type="button" class="man-card" onclick="openTutorialIndex()"><span>🎓</span><div><b>Tutorial guiado</b><p>Passo a passo prático pelo app.</p></div><i>›</i></button>`);
+ if(!scr.querySelector('#extrasCard')){const html=`<div class="sec-head" id="extrasCard"><h2>Equipe e pedidos</h2></div><div class="card"><div class="modern-note" style="margin-bottom:12px">👤 <span>Cadastre quem usa o app (você, Júlia…). O nome fica gravado em cada venda e correção.</span></div><button class="btn primary block" onclick="openOperators()">Operadores • usando: ${esc(curOp())}</button><label class="check-line" style="margin-top:14px"><input type="checkbox" ${CFG().trackOrderStatus?'checked':''} onchange="toggleTrack(this.checked)"> Controlar andamento do pedido (Em preparo › Pronto › Entregue)</label></div>`;const first=[...scr.querySelectorAll('.sec-head')].find(h=>/Fidelidade/.test(h.textContent));if(first)first.insertAdjacentHTML('beforebegin',html);else scr.insertAdjacentHTML('beforeend',html)}}catch(e){console.error(e)}return r}})();
 
 </script>
 </body>
