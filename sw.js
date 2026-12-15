@@ -1,6 +1,6 @@
-// PDVMix — Service Worker v1.33.0 CANTINHO AÇAÍ FINANCEIRO PREMIUM
+// PDVMix — Service Worker v1.35.0 CANTINHO AÇAÍ FINANCEIRO PREMIUM
 // Network-first com cache offline válido.
-const CACHE = 'pdvmix-v1.33.0-cantinho-acai-desfazer';
+const CACHE = 'pdvmix-v1.35.0-cantinho-acai-pedidos-fechamentos';
 const CORE_FILES = [
   './index.html',
   './manifest.json',
