@@ -1810,7 +1810,7 @@ u.p,u.r{display:inline-block;width:7px;height:7px;border-radius:50%;text-decorat
 .cc-status{display:flex;align-items:center;gap:10px;margin:-2px 0 12px;flex-wrap:wrap}.cc-status>span{font-size:13.5px;color:#6B5A75}
 .cc-head{margin-bottom:12px}
 </style>
-<meta name="pdvmix-build" content="1.40.2-nuvem-equipe">
+<meta name="pdvmix-build" content="1.40.3-nuvem-equipe">
 </head>
 <body>
 <div id="offlineBanner">Você está offline — o PDVMix continua funcionando normalmente.</div>
@@ -2997,7 +2997,7 @@ async function diagCopy(){
 }
 function diagWhats(){window.open('https://wa.me/?text='+encodeURIComponent(window._diagText||''),'_blank')}
 
-const APP_VERSION='1.40.2';
+const APP_VERSION='1.40.3';
 const TUTORIAL_VERSION='8';
 const TUT_DONE_KEY='pdvmix_tutorial_done_v'+TUTORIAL_VERSION;
 const TUT_STEP_KEY='pdvmix_tutorial_step_v'+TUTORIAL_VERSION;
@@ -5952,6 +5952,28 @@ function pdvRowHTML(p){const avail=productAvailableQty(p),low=Number.isFinite(av
 function togglePdvCat(id){pdvCatShut[id]=!pdvCatShut[id];renderPDVProductsOnly()}
 (function(){const r=window.renderCart;window.renderCart=function(){const x=r.apply(this,arguments);try{if(pdvView!=='blocos'||document.querySelector('.prod-qb')||cart.length)renderPDVProductsOnly()}catch(e){}return x}})();
 (function(){const r=window.renderPDV;window.renderPDV=function(){const x=r.apply(this,arguments);try{const sw=document.querySelector('#screen-pdv .pdv-sticky');if(sw&&!sw.querySelector('.pdv-sr')){const s=sw.querySelector('.search');const row=document.createElement('div');row.className='pdv-sr';s.parentNode.insertBefore(row,s);row.appendChild(s);row.insertAdjacentHTML('beforeend',viewToggleHTML());renderPDVProductsOnly()}}catch(e){console.error(e)}return x}})();
+
+/* ===== v1.40.2 — Corrigir a DATA de uma venda já lançada (ex.: venda feita depois da meia-noite no caixa de ontem) ===== */
+(function(){const m=window.openSaleManager;window.openSaleManager=function(id){m.apply(this,arguments);try{const s=saleById(id),box=document.querySelector('#modals .mgr-actions');if(!s||!box||box.querySelector('.mgr-date'))return;box.insertAdjacentHTML('afterbegin',`<button type="button" class="mgr-btn mgr-date" onclick="openSaleDateEdit('${s.id}')">${ic('calendar',22)}<span><b>Corrigir data da venda</b><small>Lançou no dia errado? Passe para ontem ou outro dia (${dateBR(ymd(s.date))})</small></span></button>`)}catch(e){console.error(e)}}})();
+let _sd=null;
+function openSaleDateEdit(id){const s=saleById(id);if(!s)return;const cur=ymd(s.date);_sd={id,day:cur};const se=saleClosedSession(s)||(()=>{const mv=saleCashMoves(s)[0];return mv?DB.cashSessions.find(x=>x.id===mv.sessionId):null})();
+ showSheet('Corrigir data • venda #'+s.number,`<div class="mgr-hero"><small>Hoje a venda está em</small><b>${dateBR(cur)}</b><span>${new Date(s.date).toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'})} • ${money(s.total)}</span></div>${se?`<div class="cc-info">Esta venda está no caixa de <b>${dateBR(ymd(se.openedAt))}</b>${se.status==='closed'?' (já fechado)':''}. O fechamento continua igual — só muda o dia em que a venda aparece em Início, Pedidos e relatórios.</div>`:''}<div class="field"><label>Passar para o dia</label><div class="quick-cash" id="sdQuick">${[[0,'Hoje'],[-1,'Ontem'],[-2,'2 dias atrás']].map(([n,l])=>`<button type="button" class="${addDays(today(),n)===cur?'on':''}" onclick="sdPick('${addDays(today(),n)}')">${l}</button>`).join('')}</div></div><div class="field"><label>Ou escolha a data</label><input class="input" type="date" id="sdDate" max="${today()}" value="${cur}" onchange="sdPick(this.value)"></div><div class="cc-info plus" id="sdSum">Escolha o novo dia.</div>`,`<button class="btn gray" onclick="openSaleManager('${id}')">Voltar</button><button class="btn green" onclick="saveSaleDate()">Salvar data</button>`);sdPick(cur,true)}
+function sdPick(d,init){if(!_sd||!d)return;if(d>today()){toast('Data futura não é aceita.');return}_sd.day=d;const s=saleById(_sd.id),cur=ymd(s.date),i=document.getElementById('sdDate');if(i)i.value=d;document.querySelectorAll('#sdQuick button').forEach(b=>{const m=(b.getAttribute('onclick')||'').match(/'([^']+)'/);b.classList.toggle('on',m&&m[1]===d)});const o=document.getElementById('sdSum');if(o)o.textContent=d===cur?'Sem mudança: a venda continua em '+dateBR(cur)+'.':'A venda vai de '+dateBR(cur)+' para '+dateBR(d)+'.'}
+async function saveSaleDate(){if(!_sd)return;const s=saleById(_sd.id);if(!s)return;const d=_sd.day,cur=ymd(s.date);if(d===cur){closeSheet();return}if(d>today()){toast('Data futura não é aceita.');return}
+ const old=new Date(s.date),nd=dateObj(d+'T12:00:00');if(d<cur)nd.setHours(23,0,0,0);else nd.setHours(old.getHours(),old.getMinutes(),old.getSeconds(),0);const iso=nd.toISOString(),was=s.date;
+ const ok=await txn(()=>{s.date=iso;saleCashMoves(s).forEach(m=>{m.date=iso});DB.stockMoves.filter(m=>m.ref===s.id&&m.type==='sale').forEach(m=>{m.date=iso});DB.receivables.filter(r=>r.saleId===s.id).forEach(r=>{r.createdAt=d});(s.editLog=s.editLog||[]).push({at:new Date().toISOString(),by:curOp(),what:'Data: '+dateBR(cur)+' → '+dateBR(d)})});
+ if(!ok)return;_sd=null;closeSheet();toast('Venda #'+s.number+' agora está em '+dateBR(d)+'.');refreshAfter()}
+
+/* ===== v1.40.3 — Caixa que ficou aberto de um dia para o outro: aviso + encerrar + abrir o de hoje ===== */
+function staleCash(){const o=cashOpen();return o&&ymd(o.openedAt)<today()?o:null}
+function staleInfo(se){const mv=DB.cashMoves.filter(m=>m.sessionId===se.id&&m.type==='sale'),nums=new Set(),numsToday=new Set();mv.forEach(m=>{const mt=(m.desc||'').match(/^Venda #(\d+)/);if(mt){nums.add(mt[1]);if(ymd(m.date)>ymd(se.openedAt))numsToday.add(mt[1])}});return{n:nums.size,after:numsToday.size}}
+function openStaleCash(){const se=staleCash();if(!se)return;const s=cashSessionStats(se),I=staleInfo(se),d=dateBR(ymd(se.openedAt)),hm=new Date(se.openedAt).toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'});
+ showSheet('Caixa aberto de outro dia',`<div class="mgr-hero"><small>Caixa aberto em</small><b>${d}</b><span>às ${hm} • ${I.n} venda(s)${I.after?' • '+I.after+' depois da meia-noite':''}</span></div><div class="cc-info">Esse caixa não foi encerrado. Encerre agora: a contagem entra no dia <b>${d}</b> e depois você abre o caixa de hoje.</div><div class="cc-card"><div class="cc-row"><span>Dinheiro esperado na gaveta</span><b>${money(s.cashExpected)}</b></div></div>${I.after?`<div class="hint-line">As vendas depois da meia-noite continuam neste fechamento (o dinheiro está nele). Se alguma precisar mudar de dia, use "Corrigir data da venda".</div>`:''}`,`<button class="btn gray" onclick="closeSheet()">Agora não</button><button class="btn danger" onclick="window._afterStale=true;closeSheet();closeCashModal()">Encerrar caixa de ${d.slice(0,5)}</button>`)}
+(function(){const c=window.commitCloseCash;window.commitCloseCash=async function(){const was=!!window._afterStale,se=cashOpen(),d=se?dateBR(ymd(se.openedAt)):'',id=se&&se.id;window._afterStale=false;const r=await c.apply(this,arguments);try{if(was&&id&&!cashOpen()){showSheet('Caixa de '+d+' encerrado',`<div class="mgr-hero"><small>Fechamento guardado em</small><b>${d}</b><span>Agora abra o caixa de hoje para continuar vendendo.</span></div>`,`<button class="btn gray" onclick="closeSheet();showClosingReport('${id}')">Ver fechamento</button><button class="btn green" onclick="closeSheet();openCashModal()">Abrir caixa de hoje</button>`)}}catch(e){console.error(e)}return r}})();
+let _staleAsked={};
+function staleCheck(){try{const se=staleCash();if(!se||_staleAsked[se.id])return;const m=document.getElementById('modals'),sh=document.querySelector('#modals .sheet,#modals .modal');if(sh)return;_staleAsked[se.id]=1;openStaleCash()}catch(e){console.error(e)}}
+(function(){const g=window.goTab;window.goTab=function(t){const x=g.apply(this,arguments);if(['inicio','pdv','caixa'].includes(t))setTimeout(staleCheck,450);return x}})();
+(function(){const r=window.renderCash;window.renderCash=function(){const x=r.apply(this,arguments);try{const se=staleCash(),p=document.querySelector('#screen-caixa .subhead p');if(se&&p){p.innerHTML='Aberto desde '+dateBR(ymd(se.openedAt)).slice(0,5)+' às '+new Date(se.openedAt).toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'})+' <b style="color:#C0392B">• caixa de outro dia</b>';const b=document.querySelector('#screen-caixa .subhead .btn.danger');if(b)b.setAttribute('onclick','openStaleCash()')}}catch(e){console.error(e)}return x}})();
 
 /* ===== v1.40.1 — Entrar na equipe direto da tela inicial (celular novo) ===== */
 function setupTeamBtnHTML(){return `<div class="restore-box" style="margin-bottom:10px"><button class="btn primary block team-join-btn" type="button" onclick="openSetupJoin()">👥 Entrar na equipe — tenho um código de convite</button><div class="install-note" style="margin-top:8px">Use esta opção no celular de quem foi convidada (ex.: a mãe da Júlia). Os dados da loja descem da nuvem automaticamente.</div></div>`}
